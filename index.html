@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Latif Akeel</title>
+<meta name="description" content="His newest post, with its links. Shia books, podcasts, apps and kids&#x27; channels worth your time, and a free tracker for the a&#x27;mal of the month.">
+<link rel="icon" type="image/png" href="https://latifalb.github.io/latif-akeel-site/favicon.png">
+<meta property="og:title" content="Latif Akeel">
+<meta property="og:description" content="His newest post, with its links. Shia books, podcasts, apps and kids&#x27; channels worth your time, and a free tracker for the a&#x27;mal of the month.">
+<link rel="canonical" href="https://latif.chosendigital.org/">
+<meta property="og:url" content="https://latif.chosendigital.org/">
+<meta property="og:image" content="https://latifalb.github.io/latif-akeel-site/share.jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#04122b">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300..700&family=Amiri:wght@400;700&family=Poppins:wght@400;500;600;700&family=Unbounded:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="https://latifalb.github.io/latif-akeel-site/app.css?v=7f3200ef">
+</head>
+<body class="night boot">
+<canvas id="lane" aria-hidden="true"></canvas>
+<canvas id="street" aria-hidden="true"></canvas>
+<div id="post" aria-hidden="true"><div><div id="roll"></div></div></div>
+<p id="here" aria-hidden="true">tonight</p>
+
+<header id="top">
+  <button id="logo" aria-label="Latif Akeel. The newest post"></button>
+  <button id="slim" aria-label="Back to the top"><i class="fan"></i><b></b><span></span></button>
+  <button id="find">Search</button>
+</header>
+
+<main id="main"></main>
+
+<nav id="bar" aria-label="Main">
+  <button data-go="latest" id="go-latest">Latest</button>
+  <button data-go="resources" id="go-resources">Resources</button>
+  <button data-go="tonight" id="go-tonight">Tonight</button>
+  <button data-go="month" id="go-month">Rajab</button>
+</nav>
+
+<!-- a dua, all of it on the page -->
+<section id="read" class="over" role="dialog" aria-modal="true" aria-labelledby="rd-t" hidden>
+  <div class="ohead"><i id="rd-p"></i><h2 id="rd-t"></h2><div class="octl"><button id="rd-m" aria-label="Smaller text">A−</button><button id="rd-l" aria-label="Larger text">A+</button><button id="rd-tr" aria-pressed="true">Transliteration</button><button data-close>Close</button></div></div>
+  <div class="obody" id="rd-b" tabindex="-1"></div>
+</section>
+
+<!-- the counter: a lantern that fills with light -->
+<section id="count" class="over" role="dialog" aria-modal="true" aria-labelledby="ct-t" hidden>
+  <div class="ohead"><h2 id="ct-t"></h2><div class="octl"><button id="ct-u">Take one off</button><button id="ct-z">Start again</button><button data-close>Close</button></div></div>
+  <div id="ct-say"></div>
+  <button id="ct-tap" aria-label="Count one"><span class="fan" id="ct-f"><i></i><b></b></span><b id="ct-n">0</b><span id="ct-of"></span></button>
+</section>
+
+<!-- one thing to learn -->
+<section id="learn" class="over" role="dialog" aria-modal="true" aria-labelledby="ln-t" hidden><div class="obody" id="ln-b" tabindex="-1"></div><button class="x" data-close>Close</button></section>
+
+<!-- the apps, one at a time: the words slide, the phone stays and its wall of icons moves under them -->
+<section id="show" class="over" role="dialog" aria-modal="true" aria-label="The apps, one at a time" hidden>
+  <div id="sh-v" aria-hidden="true"><svg viewBox="0 0 2600 1900" preserveAspectRatio="none"><path d="M0,70 C240,-30 520,150 760,50 C1000,-50 1240,120 1480,60 C1760,-10 1980,140 2200,70 C2360,20 2500,50 2760,20 L2760,1900 L0,1900 Z" fill="#0087ff" opacity=".22"/></svg><svg viewBox="0 0 2600 1900" preserveAspectRatio="none"><defs><linearGradient id="wv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b9bff"/><stop offset=".7" stop-color="#0072e0"/></linearGradient></defs><path d="M0,160 C260,60 540,240 800,140 C1060,40 1290,220 1540,150 C1800,70 2030,230 2260,160 C2420,110 2520,140 2600,120 L2600,1900 L0,1900 Z" fill="url(#wv)"/></svg></div>
+  <div id="sh-p" aria-hidden="true"><div class="scr"><b>1:10</b><i></i><svg viewBox="0 0 66 24" preserveAspectRatio="xMidYMid meet"><g fill="#fff"><rect x="0" y="14" width="3" height="4" rx="1"/><rect x="5" y="11.5" width="3" height="6.5" rx="1"/><rect x="10" y="9" width="3" height="9" rx="1"/><rect x="15" y="6" width="3" height="12" rx="1"/></g><path d="M23.5 10.5a11 11 0 0 1 14 0M26 13.4a7.4 7.4 0 0 1 9 0M28.6 16a3.4 3.4 0 0 1 3.8 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/><rect x="42.5" y="5.5" width="20" height="12" rx="3.5" fill="none" stroke="#fff" opacity=".5"/><rect x="44" y="7" width="17" height="9" rx="2" fill="#fff"/><rect x="63.5" y="9" width="1.8" height="5" rx=".9" fill="#fff" opacity=".5"/></svg><ul id="sh-w"></ul></div></div>
+  <div id="sh-h"><button id="sh-b" aria-label="Previous app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span id="sh-n" aria-live="polite"></span><button id="sh-f" aria-label="Next app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><button data-close>Close</button></div>
+  <div id="sh-t" tabindex="-1"></div>
+</section>
+
+<section id="search" class="over" role="dialog" aria-modal="true" aria-label="Search" hidden>
+  <div class="ohead"><label for="sr-q">Search</label><input id="sr-q" type="search" autocomplete="off" placeholder="A post, a dua, a book"><button data-close>Close</button></div>
+  <div class="obody" id="sr-b"></div>
+</section>
+
+<section id="intro" hidden><p id="in-1">30 nights.</p><p id="in-2">30 lanterns.</p><p id="in-3">What you do lights them.</p><button id="in-go">Begin</button></section>
+<div id="toast" role="status"><span></span><button hidden>Undo</button></div>
+<p id="load"><span>Lighting the lane</span><i></i></p>
+
+<script src="https://latifalb.github.io/latif-akeel-site/data/build.js?v=979b84a0e0"></script>
+<script src="https://latifalb.github.io/latif-akeel-site/data/posts.js?v=f99e4880"></script>
+<script src="https://latifalb.github.io/latif-akeel-site/data/rajab.js?v=cbc30ba7"></script>
+<script src="https://latifalb.github.io/latif-akeel-site/data/learn.js?v=e2d91cb8"></script>
+<script src="https://latifalb.github.io/latif-akeel-site/data/res.js?v=43d43284"></script>
+<script src="https://latifalb.github.io/latif-akeel-site/scene.js?v=92675d2c"></script>
+<script src="https://latifalb.github.io/latif-akeel-site/street.js?v=914289ec"></script>
+<script src="https://latifalb.github.io/latif-akeel-site/app.js?v=52cd5082"></script>
+</body>
+</html>

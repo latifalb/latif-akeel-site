@@ -1,0 +1,1098 @@
+/* The shelves: Latif's picks, from his posts. Built by build_data.py. */
+const SHEETS = {"covers": {"cols": 8, "rows": 3, "w": 168, "h": 244}, "books": {"cols": 6, "rows": 2, "w": 210, "h": 305}, "pubs": {"cols": 5, "rows": 4, "w": 200, "h": 250}, "pods": {"cols": 6, "rows": 8, "w": 288, "h": 162}, "icons": {"cols": 7, "rows": 4, "w": 300, "h": 300, "x": "webp"}, "kids": {"cols": 8, "rows": 3, "w": 200, "h": 250}, "kidtv": {"cols": 6, "rows": 3, "w": 288, "h": 162}};
+const SHOPS = [
+{
+"id": "books",
+"n": "Books",
+"ar": "كتب",
+"c": 0,
+"s": [
+"covers",
+"books",
+"pubs"
+],
+"l": [
+[
+"Where to buy",
+[
+{
+"k": "b:shelves",
+"n": "Shia Shelves",
+"p": "Australia",
+"d": "Sydney. Ships worldwide",
+"c": 4,
+"u": "https://shiashelves.com.au",
+"ig": "shiashelves",
+"f": "SO-05",
+"i": 0
+},
+{
+"k": "b:taha",
+"n": "House of Taha",
+"p": "UK",
+"d": "London. Delivers globally",
+"c": 4,
+"u": "https://houseoftaha.com",
+"ig": "houseoftaha",
+"f": "SO-05",
+"i": 4
+},
+{
+"k": "b:cok",
+"n": "City of Knowledge",
+"p": "Canada",
+"d": "Ships globally",
+"c": 4,
+"u": "https://cityofknowledge.ca",
+"ig": "cityofknowledge_",
+"f": "SO-05",
+"i": 8
+},
+{
+"k": "b:ahlulbayt",
+"n": "Ahlulbayt Bookstore",
+"p": "New Zealand",
+"d": "Ships worldwide",
+"c": 4,
+"u": "https://ahlulbaytbookstore.com",
+"ig": "ahlulbayt_bookstore",
+"f": "SO-05",
+"i": 12
+},
+{
+"k": "b:shabab",
+"n": "Shabab al-Janneh",
+"p": "Lectures turned into books",
+"d": "Written for youth",
+"c": 4,
+"u": "https://shababaljanneh.com",
+"ig": "shababaljanneh",
+"f": "SO-05",
+"i": 16
+}
+]
+],
+[
+"From the posts",
+[
+{
+"k": "o:B-02:0",
+"n": "The Life of the Commander of the Faithful",
+"p": "Shaykh al-Mufid",
+"d": "11 min read",
+"u": "https://www.al-islam.org/articles/life-commander-faithful-ali-ibn-abu-talib",
+"c": 1,
+"f": "B-02",
+"g": "Read it free",
+"i": 0
+},
+{
+"k": "o:B-02:1",
+"n": "A Letter from Father to Son",
+"p": "Imam Ali (a)",
+"d": "30 min read",
+"u": "https://www.al-islam.org/articles/letter-father-son-last-will-ali-ibn-abi-talib",
+"c": 1,
+"f": "B-02",
+"g": "Read it free",
+"i": 1
+},
+{
+"k": "o:B-02:2",
+"n": "Nahj al-Balaghah for Children",
+"p": "Ahlul Bayt World Assembly · for kids",
+"d": "42 short passages",
+"u": "https://www.al-islam.org/nahj-al-balaghah-children",
+"c": 1,
+"f": "B-02",
+"g": "Read it free",
+"i": 2
+},
+{
+"k": "o:BS-SECOND-CHANCE:0",
+"n": "A Second Chance: The Road from Prison to Karbala",
+"p": "Sheikh Mateen Charbonneau",
+"u": "https://www.amazon.com/dp/B0HRJZ57SJ",
+"c": 1,
+"f": "BS-SECOND-CHANCE",
+"g": "Get the book",
+"i": 3
+},
+{
+"k": "o:B-01:0",
+"n": "The Infallibles: Imam al-Baqir (a)",
+"p": "Shaykh al-Mufid",
+"d": "21 min read",
+"u": "https://www.al-islam.org/articles/infallibles-imam-muhammad-ibn-ali-al-baqir-shaykh-al-mufid",
+"c": 1,
+"f": "B-01",
+"g": "Read it free",
+"i": 4
+},
+{
+"k": "o:B-01:1",
+"n": "Narratives of Imam al-Baqir (a)",
+"p": "Tuhaf al-'Uqul · Ibn Shu'ba",
+"d": "23 min read",
+"u": "https://www.al-islam.org/tuhaf-al-uqul-ibn-shuba-al-harrani/narratives-imam-al-baqir",
+"c": 1,
+"f": "B-01",
+"g": "Read it free",
+"i": 5
+},
+{
+"k": "o:B-01:2",
+"n": "The Coins of Victory",
+"p": "Mustafa Rahmandoust · for kids",
+"d": "9 min read",
+"u": "https://www.al-islam.org/coins-victory-mustafa-rahmandoust",
+"c": 1,
+"f": "B-01",
+"g": "Read it free",
+"i": 6
+},
+{
+"k": "o:SH-01:0",
+"n": "The Trustee of Allah: A Spiritual Journey Through Ziyārat Amīnullāh",
+"p": "Sheikh Mustafa Ali Masood",
+"u": "https://www.amazon.com.au/TRUSTEE-ALLAH-Spiritual-Journey-Am%C4%ABnull%C4%81h/dp/B0G6XBY9GR",
+"c": 1,
+"f": "SH-01",
+"g": "Get the book",
+"i": 7
+}
+]
+],
+[
+"Publishers",
+[
+{
+"k": "u:tasneeminstitute",
+"n": "Tasneem Institute",
+"d": "11 books from trusted scholars, plus free short reads",
+"c": 4,
+"u": "https://www.instagram.com/tasneeminstitute/",
+"ig": "tasneeminstitute",
+"f": "SO-01",
+"i": 0
+},
+{
+"k": "u:alburaq.publications",
+"n": "al-Buraq Publications",
+"d": "US publisher and marketplace that ships worldwide",
+"c": 4,
+"u": "https://www.instagram.com/alburaq.publications/",
+"ig": "alburaq.publications",
+"f": "SO-01",
+"i": 4
+},
+{
+"k": "u:sunbehindcloud",
+"n": "Sun Behind The Cloud",
+"d": "Books for adults and kids, from parenting to tafsir",
+"c": 4,
+"u": "https://www.instagram.com/sunbehindcloud/",
+"ig": "sunbehindcloud",
+"f": "SO-01",
+"i": 8
+},
+{
+"k": "u:householdpublications",
+"n": "Household Publications",
+"d": "Books about the Household of the Prophet (s)",
+"c": 4,
+"u": "https://www.instagram.com/householdpublications/",
+"ig": "householdpublications",
+"f": "SO-01",
+"i": 12
+},
+{
+"k": "u:lanternpublications",
+"n": "Lantern Publications",
+"d": "Islam through the teachings of the Ahlulbayt (as)",
+"c": 4,
+"u": "https://www.instagram.com/lanternpublications/",
+"ig": "lanternpublications",
+"f": "SO-01",
+"i": 16
+}
+]
+]
+]
+},
+{
+"id": "podcasts",
+"n": "Podcasts",
+"ar": "بودكاست",
+"c": 1,
+"s": [
+"pods",
+"pods"
+],
+"l": [
+[
+"English",
+[
+{
+"k": "p:am",
+"n": "After Maghrib",
+"d": "Big community debates, with laughs",
+"c": 3,
+"u": "https://www.youtube.com/@AfterMaghrib",
+"f": "SO-07",
+"i": 0
+},
+{
+"k": "p:vibes",
+"n": "Shia Vibes",
+"d": "Faith and daily life, on Imam Hussein TV",
+"c": 3,
+"u": "https://www.youtube.com/playlist?list=PLgz_bSlK7VLy3J3__3Y-UMr_TbienAIWa",
+"f": "SO-07",
+"i": 3
+},
+{
+"k": "p:twelver",
+"n": "The Twelver Podcast",
+"d": "One scholar, one topic, in depth",
+"c": 3,
+"u": "https://www.youtube.com/playlist?list=PLcnwLREXLhXQ",
+"f": "SO-07",
+"i": 6
+},
+{
+"k": "p:minbar",
+"n": "Behind the Minbar",
+"d": "From Masjid Al-Rasool in Toronto",
+"c": 3,
+"u": "https://www.youtube.com/playlist?list=PLf9l5LjLMTTUolc1p5X-WSU9Y0RgSmMC7",
+"f": "SO-07",
+"i": 9
+},
+{
+"k": "p:prog",
+"n": "Progeny Podcast",
+"d": "Guest chats with Haj Mustafa Masoud",
+"c": 3,
+"u": "https://www.youtube.com/@ProgenyPodcast",
+"f": "SO-07",
+"i": 12
+}
+]
+],
+[
+"Arabic",
+[
+{
+"k": "p:hira",
+"n": "حيرة",
+"d": "الفكر والفلسفة مع الشيخ هادي اللواتي",
+"c": 3,
+"u": "https://www.youtube.com/@Hira-Hadi",
+"f": "SO-10",
+"ar": 1,
+"i": 15
+},
+{
+"k": "p:tasnim",
+"n": "تسنيم",
+"d": "قضايا فكرية معاصرة مع د. أحمد فيصل",
+"c": 3,
+"u": "https://www.youtube.com/playlist?list=PLxDVYJ08V_2r3I9rJs9ZbAqsXNXiS1VFr",
+"f": "SO-10",
+"ar": 1,
+"i": 18
+},
+{
+"k": "p:maeen",
+"n": "معين",
+"d": "رحلة مع أهل الحوزة والمنبر",
+"c": 3,
+"u": "https://www.youtube.com/@ma3een",
+"f": "SO-10",
+"ar": 1,
+"i": 21
+},
+{
+"k": "p:mu",
+"n": "مثقف",
+"d": "حوارات فكرية وثقافية للشباب",
+"c": 3,
+"u": "https://www.youtube.com/@Muthaqaf313",
+"f": "SO-10",
+"ar": 1,
+"i": 24
+},
+{
+"k": "p:sirat",
+"n": "الصراط",
+"d": "السيرة والعقيدة مع الشيخ جعفر الوائلي",
+"c": 3,
+"u": "https://www.youtube.com/playlist?list=PLvj6TD61dCDi-zXRYyE_idLBwF-uGFJ1n",
+"f": "SO-10",
+"ar": 1,
+"i": 27
+},
+{
+"k": "p:hujjah",
+"n": "الحجة",
+"d": "حوارات متنوعة مع إبراهيم حسن",
+"c": 3,
+"u": "https://www.youtube.com/@Al-Hujjah_Podcast",
+"f": "SO-10",
+"ar": 1,
+"i": 30
+},
+{
+"k": "p:shaq",
+"n": "شقشقة",
+"d": "العقيدة والسيرة مع الملا أحمد صدّيق",
+"c": 3,
+"u": "https://www.youtube.com/@AhmadSeddiq",
+"f": "SO-06",
+"ar": 1,
+"i": 33
+},
+{
+"k": "p:najaf",
+"n": "بتوقيت النجف",
+"d": "النجف الأشرف وحوزتها العلمية",
+"c": 3,
+"u": "https://www.youtube.com/@najaf.time0",
+"f": "SO-06",
+"ar": 1,
+"i": 36
+},
+{
+"k": "p:qaida",
+"n": "١٠٠ قاعدة قرآنية",
+"d": "مع الشيخ زمان الحسناوي",
+"c": 3,
+"u": "https://www.youtube.com/playlist?list=PLd8ISZnHEDu0",
+"f": "SO-06",
+"ar": 1,
+"i": 39
+},
+{
+"k": "p:hynama",
+"n": "هَيْنَمة",
+"d": "قضايا المجتمع بمنظور ديني",
+"c": 3,
+"u": "https://www.youtube.com/@HYNAMA",
+"f": "SO-06",
+"ar": 1,
+"i": 42
+},
+{
+"k": "p:kash",
+"n": "كشكول",
+"d": "حوارات دينية وثقافية من البحرين",
+"c": 3,
+"u": "https://www.youtube.com/@KashkoolBahrani",
+"f": "SO-06",
+"ar": 1,
+"i": 45
+}
+]
+]
+]
+},
+{
+"id": "apps",
+"n": "Apps",
+"ar": "تطبيقات",
+"c": 2,
+"s": [
+"icons",
+"icons"
+],
+"l": [
+[
+"English",
+[
+{
+"k": "a:Shia+",
+"n": "Shia+",
+"l": "Shia+",
+"h": "Prayer times.",
+"b": "On your wrist.",
+"d": "An Apple Watch app, Lock Screen widgets, the adhan and a daily a'mal tracker. No ads.",
+"s": "1511772373",
+"p": "com.alkisa.ShiaPlus",
+"ig": "alkisafoundation",
+"u": "https://apps.apple.com/app/id1511772373",
+"f": "SO-11",
+"i": 0
+},
+{
+"k": "a:ShiaNūr",
+"n": "ShiaNūr",
+"l": "ShiaNūr",
+"h": "Recite the Quran.",
+"b": "It follows you.",
+"d": "Skip a word and it turns red until you say it right. Plus duas and ziyarat, in 17 languages.",
+"s": "6784434772",
+"p": "com.nahiaahmad.shianur",
+"ig": "shianurofficial",
+"u": "https://apps.apple.com/app/id6784434772",
+"f": "SO-11",
+"i": 1
+},
+{
+"k": "a:Anwaar",
+"n": "Anwaar",
+"l": "Anwaar",
+"h": "Find a hadith.",
+"b": "With its source.",
+"d": "4,450 hadith in Arabic, 2,800 in English. Search by topic, speaker or book, even offline.",
+"s": "1544517430",
+"p": "com.hhafiz.anwaar",
+"ig": "anwaarhadithapp",
+"u": "https://apps.apple.com/app/id1544517430",
+"f": "SO-11",
+"i": 2
+},
+{
+"k": "a:Habib",
+"n": "Habib",
+"l": "Habib",
+"h": "Ask for a dua.",
+"b": "It opens it.",
+"d": "An AI assistant for 1,000+ duas, 13,000 books and the full Quran, in 20 languages.",
+"s": "1658719511",
+"p": "com.habibapp.habib",
+"ig": "habibofficial_en",
+"u": "https://apps.apple.com/app/id1658719511",
+"f": "SO-11",
+"i": 3
+},
+{
+"k": "a:Al-Ayn",
+"n": "Al-Ayn",
+"l": "Al-Ayn",
+"h": "Support an orphan.",
+"b": "In a few taps.",
+"d": "Donate to the care of orphaned children, and keep track of what you give.",
+"s": "1424196412",
+"p": "com.tis.alayn",
+"ig": "alaynuk",
+"u": "https://apps.apple.com/app/id1424196412",
+"f": "SO-11",
+"i": 4
+},
+{
+"k": "a:Balagha",
+"n": "Balagha",
+"l": "Balagha",
+"h": "Nahj al-Balagha.",
+"b": "In your language.",
+"d": "The words of Imam Ali (a) in English, Urdu, Farsi, French and more than 20 others.",
+"p": "balagha.app",
+"w": "https://balagha.app",
+"u": "https://balagha.app",
+"f": "SO-11",
+"i": 5
+},
+{
+"k": "a:Mimber",
+"n": "Mimber",
+"l": "Mimber",
+"h": "A Shia library.",
+"b": "Even offline.",
+"d": "Dozens of books and audiobooks, plus a 40-day Ziyarat Ashura streak. No ads, no account.",
+"s": "6826908309",
+"p": "com.mimber.reader",
+"ig": "imam.and.science",
+"u": "https://apps.apple.com/app/id6826908309",
+"f": "SO-03",
+"i": 6
+},
+{
+"k": "a:Mizan Institute",
+"n": "Mizan Institute",
+"l": "Mizan",
+"h": "Take a class.",
+"b": "On the drive.",
+"d": "Podcasts on Nahj al-Balagha and Sahifa Sajjadiya, plus full courses with lessons and quizzes.",
+"s": "6781542232",
+"p": "org.mizaninstitute.app",
+"ig": "mizan.institute",
+"u": "https://apps.apple.com/app/id6781542232",
+"f": "SO-03",
+"i": 7
+},
+{
+"k": "a:Divine Pearls",
+"n": "Divine Pearls",
+"l": "Divine Pearls",
+"h": "All of Mafatih.",
+"b": "In your pocket.",
+"d": "The full Quran, Mafatih and Sahifa Sajjadiya, with audio and translation for almost everything.",
+"s": "958928454",
+"p": "com.namazandduas",
+"u": "https://apps.apple.com/app/id958928454",
+"f": "SO-03",
+"i": 8
+},
+{
+"k": "a:Shia Toolkit",
+"n": "Shia Toolkit",
+"l": "Shia Toolkit",
+"h": "3,000+ ebooks.",
+"b": "And the adhan.",
+"d": "Prayer times, monthly a'mal, Hajj and ziyarat guides, plus hyder.ai to ask questions.",
+"s": "702458202",
+"p": "anywheresoftware.b4a.SIAToolKit",
+"ig": "shia.toolkit",
+"u": "https://apps.apple.com/app/id702458202",
+"f": "SO-03",
+"i": 9
+},
+{
+"k": "a:Shia Muslim",
+"n": "Shia Muslim",
+"l": "Shia Muslim",
+"h": "Qadha to make up?",
+"b": "Track it here.",
+"d": "Logs your missed prayers and fasts. Also has the Quran in 20 languages and 6,000+ hadith.",
+"s": "1613187510",
+"p": "com.shiamuslimproject.main",
+"ig": "shiamuslim_app",
+"u": "https://apps.apple.com/app/id1613187510",
+"f": "SO-03",
+"i": 10
+},
+{
+"k": "a:Tafsir Tadabbur al-Qur'an",
+"n": "Tafsir Tadabbur al-Qur'an",
+"l": "Tadabbur",
+"h": "Don't just recite.",
+"b": "Understand it.",
+"d": "Tafsir Tadabbur al-Qur'an: verse commentary and reflections, from The World Federation.",
+"s": "6760207918",
+"p": "org.worldfederation.tafsirapp",
+"ig": "wfksimc",
+"u": "https://apps.apple.com/app/id6760207918",
+"f": "SO-03",
+"i": 11
+},
+{
+"k": "a:Hujjah.org",
+"n": "Hujjah.org",
+"l": "Hujjah",
+"h": "A direct line",
+"b": "to Najaf.",
+"d": "Ask a ruling and see its source in Sayyid al-Sistani's books.",
+"p": "org.hujjah.app",
+"w": "https://hujjah.org",
+"o": "The iPhone app is on its way.",
+"ig": "hujjah_org",
+"u": "https://hujjah.org",
+"f": "SO-03",
+"i": 12
+},
+{
+"k": "a:Thaqalayn",
+"n": "Thaqalayn",
+"l": "Thaqalayn",
+"h": "32,000+ hadith.",
+"b": "One app.",
+"d": "Al-Kafi, Nahj al-Balagha and the Quran with tafsir, all searchable offline.",
+"s": "1632308350",
+"p": "com.thaqa.book_app",
+"ig": "thaqalayn.foundation",
+"u": "https://apps.apple.com/app/id1632308350",
+"f": "SO-02",
+"i": 13
+},
+{
+"k": "a:Quran Hadi",
+"n": "Quran Hadi",
+"l": "Quran Hadi",
+"h": "Ask the tafsir.",
+"b": "Get answers.",
+"d": "AI chat built on Ahlul Bayt tafsir, plus word-by-word English for every ayah.",
+"s": "1448200816",
+"p": "net.firstcause.quran_english",
+"u": "https://apps.apple.com/app/id1448200816",
+"f": "SO-02",
+"i": 14
+},
+{
+"k": "a:Rawda",
+"n": "Rawda",
+"l": "Rawda",
+"h": "Name any latmiya.",
+"b": "In seconds.",
+"d": "Shiazam listens and finds it. Thousands of latmiyat, duas and ziyarat, no ads.",
+"s": "6747696109",
+"p": "com.rawdaplayer.rawda",
+"ig": "rawda.app",
+"u": "https://apps.apple.com/app/id6747696109",
+"f": "SO-02",
+"i": 15
+},
+{
+"k": "a:Deen",
+"n": "Deen",
+"l": "Deen",
+"h": "Learn your deen.",
+"b": "Step by step.",
+"d": "Lessons from Tawhid to Imamate, plus an AI that cites its source. Fiqh rulings from sistani.org.",
+"s": "6762211567",
+"p": "com.thedeenfoundation.deen",
+"ig": "thedeen.foundation",
+"u": "https://apps.apple.com/app/id6762211567",
+"f": "SO-02",
+"i": 16
+},
+{
+"k": "a:Shia Research",
+"n": "Shia Research",
+"l": "Shia Research",
+"h": "Ask anything.",
+"b": "See the source.",
+"d": "AI answers from 375,000+ passages of the Four Books and more, cited line by line.",
+"s": "6794732891",
+"p": "org.shiaresearch.library",
+"ig": "shiaresearchorg",
+"u": "https://apps.apple.com/app/id6794732891",
+"f": "SO-02",
+"i": 17
+},
+{
+"k": "a:DeenWell",
+"n": "DeenWell",
+"l": "DeenWell",
+"h": "Short lessons.",
+"b": "Real sources.",
+"d": "Illustrated chapters on the Prophets, Ahlul Bayt and Karbala, cited from al-Kafi and Nahj al-Balagha.",
+"s": "6784243129",
+"p": "com.deenwell.app",
+"ig": "deenwellco",
+"u": "https://apps.apple.com/app/id6784243129",
+"f": "SO-02",
+"i": 18
+}
+]
+],
+[
+"Arabic",
+[
+{
+"k": "a:Haqibat al-Mumin",
+"n": "Haqibat al-Mumin",
+"l": "حقيبة المؤمن",
+"h": "عبادات يومك.",
+"b": "في حقيبة واحدة.",
+"d": "مواقيت الصلاة، وأكثر من ٧٠٠ دعاء وزيارة وذكر، وعدّاد للركعات لمن يسهو في صلاته.",
+"s": "935681991",
+"p": "net.alkafeel.mcb",
+"ig": "haqybatelmomen",
+"u": "https://apps.apple.com/app/id935681991",
+"f": "SO-08",
+"ar": 1,
+"i": 19
+},
+{
+"k": "a:Al-Mojib",
+"n": "Al-Mojib",
+"l": "المجيب",
+"h": "عندك سؤال شرعي؟",
+"b": "اسأل المجيب.",
+"d": "أرسل سؤالك دون ذكر اسمك، ويأتيك الجواب وفق آراء المراجع، ومنهم السيد السيستاني (دام ظله).",
+"s": "1478516416",
+"p": "com.almojib.app",
+"ig": "almojib.application",
+"u": "https://apps.apple.com/app/id1478516416",
+"f": "SO-08",
+"ar": 1,
+"i": 20
+},
+{
+"k": "a:Quran Hadi ar",
+"n": "Quran Hadi",
+"l": "القرآن الهادي",
+"h": "اقرأ الآية.",
+"b": "وافهم تفسيرها.",
+"d": "تفاسير الميزان والأمثل والنور، وتفسير روائي عن أهل البيت (عليهم السلام).",
+"s": "1099481888",
+"p": "net.firstcause.quran_arabic",
+"u": "https://apps.apple.com/app/id1099481888",
+"f": "SO-08",
+"ar": 1,
+"i": 21
+},
+{
+"k": "a:Mafatih al-Jinan",
+"n": "Mafatih al-Jinan",
+"l": "مفاتيح الجنان",
+"h": "مفاتيح الجنان.",
+"b": "قراءةً واستماعًا.",
+"d": "أعمال اليوم جاهزة أمامك، وأدعية الشهر تظهر لك تلقائيًا.",
+"s": "1556901446",
+"p": "com.inhousecode.todayprayers",
+"u": "https://apps.apple.com/app/id1556901446",
+"f": "SO-08",
+"ar": 1,
+"i": 22
+},
+{
+"k": "a:Wafid",
+"n": "Wafid",
+"l": "وافد",
+"h": "زيارة العتبات.",
+"b": "أسهل مع وافد.",
+"d": "بثّ مباشر وحجز المضيف وإرشاد الزائر، من العتبة العلوية المقدسة.",
+"s": "6741360214",
+"p": "net.imamali.wafid",
+"ig": "imamalinet",
+"u": "https://apps.apple.com/app/id6741360214",
+"f": "SO-08",
+"ar": 1,
+"i": 23
+},
+{
+"k": "a:Pure Self",
+"n": "Pure Self",
+"l": "النفس الزكية",
+"h": "مواقيت الصلاة.",
+"b": "ومناسبات الشيعة.",
+"d": "مع أدعية وزيارات كل يوم، وأكثر من ١٦ ألف تقييم في متجر السعودية.",
+"s": "409021279",
+"o": "iPhone only.",
+"u": "https://apps.apple.com/app/id409021279",
+"f": "SO-08",
+"ar": 1,
+"i": 24
+}
+]
+]
+],
+"need": [
+[
+"Qur'an and tafsir",
+[
+1,
+11,
+14,
+21
+]
+],
+[
+"Hadith and books",
+[
+2,
+5,
+6,
+13
+]
+],
+[
+"Duas and a'mal",
+[
+8,
+19,
+22
+]
+],
+[
+"Prayer, every day",
+[
+0,
+9,
+10,
+24
+]
+],
+[
+"Ask a question",
+[
+3,
+12,
+17,
+20
+]
+],
+[
+"Listen and learn",
+[
+7,
+15,
+16,
+18
+]
+],
+[
+"Give and visit",
+[
+4,
+23
+]
+]
+],
+"spot": [
+[
+0,
+81.0,
+238.1
+],
+[
+0,
+233.0,
+328.1
+],
+[
+1,
+119.0,
+238.1
+],
+[
+2,
+157.0,
+238.1
+],
+[
+3,
+195.0,
+238.1
+],
+[
+4,
+233.0,
+238.1
+],
+[
+5,
+271.0,
+238.1
+],
+[
+19,
+309.0,
+238.1
+],
+[
+20,
+81.0,
+268.1
+],
+[
+20,
+271.0,
+328.1
+],
+[
+21,
+119.0,
+268.1
+],
+[
+22,
+157.0,
+268.1
+],
+[
+23,
+233.0,
+268.1
+],
+[
+24,
+271.0,
+268.1
+],
+[
+6,
+309.0,
+268.1
+],
+[
+7,
+81.0,
+298.1
+],
+[
+7,
+309.0,
+328.1
+],
+[
+8,
+119.0,
+298.1
+],
+[
+9,
+157.0,
+298.1
+],
+[
+10,
+233.0,
+298.1
+],
+[
+11,
+271.0,
+298.1
+],
+[
+14,
+309.0,
+298.1
+],
+[
+16,
+81.0,
+328.1
+],
+[
+17,
+119.0,
+328.1
+],
+[
+18,
+157.0,
+328.1
+],
+[
+13,
+195,
+283.4,
+29.7
+],
+[
+15,
+185.2,
+314.7,
+16.9
+],
+[
+12,
+204.8,
+314.7,
+16.9
+]
+],
+"z": 23.7
+},
+{
+"id": "kids",
+"n": "Kids",
+"ar": "أطفال",
+"c": 4,
+"s": [
+"kids",
+"kidtv"
+],
+"l": [
+[
+"Books and toys",
+[
+{
+"k": "k:umaimenbooks",
+"n": "UmAimen Books Ltd",
+"d": "Stories and toys about the Ahlulbayt (as)",
+"c": 4,
+"u": "https://www.instagram.com/umaimenbooks/",
+"ig": "umaimenbooks",
+"f": "SO-04",
+"i": 0
+},
+{
+"k": "k:kisapublications",
+"n": "Kisa Publications",
+"d": "Scholar-led books, starting from age 0 to 3",
+"c": 4,
+"u": "https://www.instagram.com/kisapublications/",
+"ig": "kisapublications",
+"f": "SO-04",
+"i": 4
+},
+{
+"k": "k:sanadipublications",
+"n": "Sanadi Publications",
+"d": "Usul al-Deen and ABCs for little ones",
+"c": 4,
+"u": "https://www.instagram.com/sanadipublications/",
+"ig": "sanadipublications",
+"f": "SO-04",
+"i": 8
+},
+{
+"k": "k:figsnolive",
+"n": "Figs & Olives",
+"d": "For the child who asks why we pray",
+"c": 4,
+"u": "https://www.instagram.com/figsnolive/",
+"ig": "figsnolive",
+"f": "SO-04",
+"i": 12
+},
+{
+"k": "k:uswah_books",
+"n": "Uswah Books",
+"d": "Karbala stories for ages 5 to 15",
+"c": 4,
+"u": "https://www.instagram.com/uswah_books/",
+"ig": "uswah_books",
+"f": "SO-04",
+"i": 16
+}
+]
+],
+[
+"YouTube",
+[
+{
+"k": "c:huda",
+"n": "Huda Kidz TV",
+"d": "Ali and Zahra step into stories of the Ahlulbayt (as)",
+"c": 3,
+"u": "https://www.youtube.com/@HudaKidzTV",
+"f": "SO-19",
+"i": 0
+},
+{
+"k": "c:fatimiyah",
+"n": "Fatimiyah Animations",
+"d": "Short stories with lessons from the Imams (as)",
+"c": 3,
+"u": "https://www.youtube.com/@Fatimiyah_Animations",
+"f": "SO-19",
+"i": 3
+},
+{
+"k": "c:lfk",
+"n": "Lady Fatemah Kids TV",
+"d": "Home of The Ali & Zahra Show",
+"c": 3,
+"u": "https://www.youtube.com/@LadyFatemahKidsTV",
+"f": "SO-19",
+"i": 6
+},
+{
+"k": "c:kisa",
+"n": "Kisa Kids",
+"d": "Cartoons, rhymes and Quran words",
+"c": 3,
+"u": "https://www.youtube.com/@KisaKids",
+"f": "SO-19",
+"i": 9
+},
+{
+"k": "c:faraj",
+"n": "Faraj Kids",
+"d": "Nasheeds and cartoon adventures",
+"c": 3,
+"u": "https://www.youtube.com/@farajkids",
+"f": "SO-19",
+"i": 12
+}
+]
+]
+]
+}
+];

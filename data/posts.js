@@ -1,0 +1,409 @@
+/* Every post, newest first. Built by build_data.py. */
+const POSTS = [
+{
+"id": "SO-19",
+"on": "2026-12-25T08:35:50+08:00",
+"t": "5 Shia YouTube channels to put on for your kids",
+"u": "https://www.instagram.com/p/DhWgObPIb2k/"
+},
+{
+"id": "C-05",
+"on": "2026-12-24T21:31:40+08:00",
+"t": "How did a poem open a prison door?",
+"u": "https://www.instagram.com/p/DhVUNyzIPnD/",
+"go": [
+"Watch the clip",
+"https://www.instagram.com/reel/DhP8f0JQ3VN/"
+],
+"learn": 1
+},
+{
+"id": "SO-10",
+"on": "2026-12-24T17:46:58+08:00",
+"t": "٦ بودكاستات شيعية على يوتيوب تستحق المتابعة، الجزء الثاني من تعليقاتكم واختياراتنا",
+"u": "https://www.instagram.com/p/DhU6fEiodM6/",
+"ar": 1
+},
+{
+"id": "W3-C1",
+"on": "2026-12-24T15:31:44+08:00",
+"t": "A'mal Umm Dawud, step by step",
+"u": "https://www.instagram.com/p/DhUrBjjFViD/",
+"x": [
+"Imam al-Sadiq (a) taught her this a'mal, and he came home",
+"That's A'mal Umm Dawud, and its day is tomorrow: Friday 25 Dec, 15 Rajab. It's for needs, hardship and oppression.",
+"If you've been fasting the White Days, you've already done the first part. Set aside a quiet afternoon, put your phone away, and follow the steps."
+],
+"src": [
+"Sources: Mafatih al-Jinan (15 Rajab), Misbah al-Mutahajjid, Iqbal al-A'mal 3:237. Umm Dawud's story: duas.org."
+],
+"act": [
+"rajab",
+15
+]
+},
+{
+"id": "SO-11",
+"on": "2026-12-24T13:31:55+08:00",
+"t": "6 more Shia apps worth downloading: five from your comments on parts 1 and 2, plus one from me",
+"u": "https://www.instagram.com/p/DhUdS-ijfQk/"
+},
+{
+"id": "E-02",
+"on": "2026-12-24T11:44:08+08:00",
+"t": "Still waiting on your dua? Imam Ali (a) wrote about this to his son",
+"u": "https://www.instagram.com/p/DhUQ_AaoTvh/",
+"learn": 1
+},
+{
+"id": "SO-07",
+"on": "2026-12-24T06:33:48+08:00",
+"t": "5 Shia podcasts worth following, all in English and free on YouTube",
+"u": "https://www.instagram.com/p/DhTtc6EHRfj/"
+},
+{
+"id": "SO-04",
+"on": "2026-12-23T22:39:54+08:00",
+"t": "5 Shia kids' publishers worth a follow",
+"u": "https://www.instagram.com/p/DhS3NoroOXt/"
+},
+{
+"id": "C-04",
+"on": "2026-12-23T21:31:35+08:00",
+"t": "When does raising a child begin?",
+"u": "https://www.instagram.com/p/DhSvaUBoZl1/",
+"go": [
+"Watch the clip",
+"https://www.instagram.com/reel/DhEnnUbhF8h/"
+],
+"learn": 1
+},
+{
+"id": "SO-08",
+"on": "2026-12-23T14:55:50+08:00",
+"t": "٦ تطبيقات شيعية تستحق التحميل",
+"u": "https://www.instagram.com/p/DhSCHO_lert/",
+"ar": 1
+},
+{
+"id": "T-04",
+"on": "2026-12-23T10:52:26+08:00",
+"t": "Look closely at the shabbak of Imam Ali (as) in Najaf and you will see grapes everywhere: in the corners of the arches, on the pillars, and along the frames",
+"u": "https://www.instagram.com/p/DhRmRXpIcDQ/",
+"x": [
+"Dr Abdulhadi al-Ibrahimi, historian of the shrine, says it is not random decoration. He links it to the narrations: grapes are called the best of fruit, and Imam Ali (as) used to eat them with bread.",
+"Did you notice them when you visited?"
+],
+"src": [
+"Makarim al-Akhlaq by al-Tabarsi, p. 174",
+"Dr Abdulhadi al-Ibrahimi on the Najaf Time podcast (بتوقيت النجف)",
+"Photo: imamali.net, the official site of the shrine"
+]
+},
+{
+"id": "SO-05",
+"on": "2026-12-23T06:01:58+08:00",
+"t": "Where to buy Shia books, wherever you live",
+"u": "https://www.instagram.com/p/DhRFAiUnbIm/"
+},
+{
+"id": "C-03",
+"on": "2026-12-22T21:01:35+08:00",
+"t": "Why did the Imam refuse to make dua?",
+"u": "https://www.instagram.com/p/DhQHLaAIGI-/",
+"go": [
+"Watch the full talk",
+"https://www.youtube.com/watch?v=jP8Qgh_0hUY"
+],
+"learn": 1
+},
+{
+"id": "SO-06",
+"on": "2026-12-22T15:12:52+08:00",
+"t": "٥ بودكاستات شيعية على يوتيوب تستحق المتابعة",
+"u": "https://www.instagram.com/p/DhPfRWxFbsm/",
+"ar": 1
+},
+{
+"id": "T-03",
+"on": "2026-12-22T13:13:53+08:00",
+"t": "5 things most visitors miss at the shrine of Imam Ali (as)",
+"u": "https://www.instagram.com/p/DhPRqs8Dbg_/",
+"x": [
+"The building standing today was begun in 1614, designed under Shaykh al-Baha'i, a scholar of religion, mathematics and astronomy. Look at where the sun rises, where one shadow falls, and which side you walk in from. Very little of it is by chance.",
+"Which one did you not know?"
+],
+"src": [
+"Dr Abdulhadi al-Ibrahimi, historian of the shrine, on the Najaf Time podcast (بتوقيت النجف)",
+"imamali.net, the official site of the shrine",
+"Tafsir al-Ayyashi, vol. 2, on verse 7:157",
+"Photos: almerja.com"
+]
+},
+{
+"id": "SO-03",
+"on": "2026-12-22T09:20:12+08:00",
+"t": "6 Shia apps worth downloading, plus one very exciting one on the way",
+"u": "https://www.instagram.com/p/DhO26XejbD-/"
+},
+{
+"id": "CL-04",
+"on": "2026-12-22T08:01:32+08:00",
+"t": "Born inside the Ka'bah. The Ka'bah opened itself for him",
+"u": "https://www.instagram.com/p/DhOt6jJDShF/",
+"x": [
+"The door of Khaybar took 40 men to move. Amir al-Mu'mineen (a), on bread, salt and yoghurt, ripped it off the ground. They asked him how. He said it wasn't his physical strength, it was the spiritual strength Allah gave him.",
+"Your spiritual health is what pushes your physical health beyond its limits. Shahr Ramadan is the proof.",
+"13 Rajab is almost here."
+]
+},
+{
+"id": "W2-C3",
+"on": "2026-12-21T23:32:51+08:00",
+"t": "Fasting in Rajab: 7 rulings",
+"u": "https://www.instagram.com/p/DhNztPXFMi9/",
+"x": [
+"Owe Ramadan fasts? Forgot to make the intention? Ate by mistake? Travelling? Here's what Sayyid al-Sistani says.",
+"All of Rajab is a recommended time to fast."
+],
+"src": [
+"Source: sistani.org (Q&A on recommended fasting). For followers of Sayyid al-Sistani; for anything not covered, ask the office."
+],
+"go": [
+"Read it on sistani.org",
+"https://www.sistani.org/arabic/qa/0572/"
+]
+},
+{
+"id": "SO-02",
+"on": "2026-12-21T16:41:30+08:00",
+"t": "6 Shia apps worth downloading",
+"u": "https://www.instagram.com/p/DhNEnrEFUXt/"
+},
+{
+"id": "SO-01",
+"on": "2026-12-20T21:26:29+08:00",
+"t": "5 Shia book publishers worth a follow",
+"u": "https://www.instagram.com/p/DhLAcJloJUV/"
+},
+{
+"id": "E-01",
+"on": "2026-12-20T19:07:45+08:00",
+"t": "Going through a hard time? Fast.",
+"u": "https://www.instagram.com/p/DhKwj_KoJur/",
+"go": [
+"Read it free",
+"https://www.al-islam.org/message-thaqalayn/vol11-n2-2010/merits-fasting-and-month-ramadan-mohammad-ali-shomali/merits-fasting"
+],
+"learn": 1
+},
+{
+"id": "dua-D05",
+"on": "2026-12-20T13:28:12+08:00",
+"t": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِرَحْمَتِكَ الَّتِي وَسِعَتْ كُلَّ شَيْءٍ",
+"u": "https://www.instagram.com/reel/DhKJpzkh0_J/",
+"x": [
+"The opening of Dua Kumayl, taught by Imam Ali (a) to Kumayl ibn Ziyad. Shrine of Imam Ali (a), Najaf.",
+"Recited by Abathar al-Halwachi @abather_alhalwachi"
+],
+"ar": 1,
+"v": 1,
+"dua": "kumayl"
+},
+{
+"id": "W2-C2",
+"on": "2026-12-20T10:58:15+08:00",
+"t": "The White Days of Rajab",
+"u": "https://www.instagram.com/p/DhJ4jHgoSJ8/",
+"x": [
+"Three days, and so much packed into them: the fast, the night prayers, the birth of Imam Ali (a), the Ziyarah of Imam Husayn (a), and A'mal Umm Dawud.",
+"Plan it now so it doesn't sneak up on you."
+],
+"src": [
+"Source: Mafatih al-Jinan (13–15 Rajab) · Iqbal al-A'mal"
+],
+"act": [
+"rajab",
+13
+]
+},
+{
+"id": "B-02",
+"on": "2026-12-19T17:07:19+08:00",
+"t": "3 reads on Imam Ali (a)",
+"u": "https://www.instagram.com/p/DhH9_n7Fdks/"
+},
+{
+"id": "CL-03",
+"on": "2026-12-18T19:52:28+08:00",
+"t": "We think Jannah gets built after we die. The angels are building it right now",
+"u": "https://www.instagram.com/p/DhFsGByoVni/",
+"x": [
+"On the night of Mi'raj, the Prophet (s) saw angels building with bricks of gold and silver, stopping every so often. Their materials? Subhan Allah, Alhamdulillah, La ilaha illa Allah, Allahu Akbar, from the tongue of the believer. When he says them, they build. When he stops, they stop.",
+"Narrated from Imam al-Sadiq (a). Bihar al-Anwar, vol. 8, p. 123.",
+"So this Rajab, what are you building?"
+]
+},
+{
+"id": "C-02",
+"on": "2026-12-18T16:36:48+08:00",
+"t": "Can AI replace the faqih?",
+"u": "https://www.instagram.com/p/DhFVtHWlf4N/",
+"go": [
+"Watch the clip",
+"https://www.instagram.com/reel/Dg140ExS8RU/"
+],
+"learn": 1
+},
+{
+"id": "amal-tracker-promo",
+"on": "2026-12-18T07:39:57+08:00",
+"t": "I turned the a'mal of Rajab into a free tracker for your phone",
+"u": "https://www.instagram.com/reel/DhEYNCLs3VY/",
+"x": [
+"Every day of Rajab is laid out in order, from Mafatih al-Jinan. Tap any dua to read it line by line in Arabic, transliteration and English. Tick off what you've done and watch your month fill up.",
+"Sha'ban opens on 9 January, moon permi"
+],
+"v": 1,
+"act": [
+"",
+0
+]
+},
+{
+"id": "BS-SECOND-CHANCE",
+"on": "2026-12-17T23:00:07+08:00",
+"t": "A Second Chance",
+"u": "https://www.instagram.com/p/DhDcxpQFF14/"
+},
+{
+"id": "C-01",
+"on": "2026-12-17T16:21:26+08:00",
+"t": "Tell your work: I have prayer.",
+"u": "https://www.instagram.com/p/DhCvJwoFYLn/",
+"go": [
+"Watch the full talk",
+"https://www.youtube.com/watch?v=WBV751nuTRw"
+],
+"learn": 1
+},
+{
+"id": "T-01",
+"on": "2026-12-16T22:56:35+08:00",
+"t": "Same author. Same hadith. Two different texts",
+"u": "https://www.instagram.com/p/DhA3lPGFNmx/",
+"x": [
+"When the verse \"And warn your nearest kin\" (26:214) was revealed, the Prophet gathered his family and asked who would stand with him. This is Hadith al-Dar.",
+"In his History, al-Tabari records the Prophet saying of Imam Ali: \"This is my brother, my successor and my caliph among you.\"\nIn his Tafsir, the same words read: \"This is my brother, and such-and-such.\"",
+"Tarikh al-Tabari, vol. 2, p. 321 (ed. Muhammad Abu al-Fadl Ibrahim)\nTafsir al-Tabari, vol. 17, p. 663 (ed. Abdullah al-Turki)"
+],
+"src": [
+"Translated from the research of Sayyid Mohamad Badreddine (@mohamad_badredine). Document after document, follow along until the anniversary of Imam Ali's birth on 13 Rajab."
+]
+},
+{
+"id": "W2-C1",
+"on": "2026-12-16T07:32:26+08:00",
+"t": "Laylat al-Raghaib, step by step",
+"u": "https://www.instagram.com/p/Dg_N0jbIQVz/",
+"x": [
+"Here's exactly how to do it, step by step, with the Arabic",
+"Don't leave it to the night itself to work it out.",
+"Pray it with the intention of raja', in the hope that it is desired by Allah."
+],
+"src": [
+"Source: Mafatih al-Jinan (acts of Rajab) · Iqbal al-A'mal 3:185"
+],
+"act": [
+"rajab",
+"raghaib"
+]
+},
+{
+"id": "CL-01",
+"on": "2026-12-15T08:08:39+08:00",
+"t": "Allah tells the angels: wait. Don't write it down yet",
+"u": "https://www.instagram.com/p/Dg8tK5MjWwo/",
+"x": [
+"You slipped up. Before that sin is even written, there's a window to regret it, make up for it with something good, and ask Allah for forgiveness. Look how patient Allah is with us.",
+"Amir al-Mu'mineen (a) says: \"He who is given the opportunity to seek forgiveness is not deprived of forgiveness.\" (Nahj al-Balagha, Saying 135)",
+"Rajab is the month of forgiveness. The door is open. Take it."
+]
+},
+{
+"id": "W2-C4",
+"on": "2026-12-14T20:10:13+08:00",
+"t": "Praying the Rajab prayers: 7 rulings",
+"u": "https://www.instagram.com/p/Dg7a81tINym/",
+"x": [
+"Two at a time, just like Fajr. And 5 more questions everyone has before the Rajab prayers: one niyyah or many? Sitting down? Only al-Fatiha? For your parents? Here's what Sayyid al-Sistani says."
+],
+"src": [
+"Source: sistani.org (Q&A on recommended prayers). For followers of Sayyid al-Sistani; for anything not covered, ask the office."
+],
+"go": [
+"Read it on sistani.org",
+"https://www.sistani.org/arabic/qa/0561/"
+]
+},
+{
+"id": "feeling-lost",
+"on": "2026-12-14T14:43:55+08:00",
+"t": "When you feel lost, start with how you think of Allah",
+"u": "https://www.instagram.com/reel/Dg61kdFKNdu/",
+"x": [
+"Imam al-Riḍā (a) said: \"Be hopeful about Allah, because Allah, the Most Majestic, the Most Holy, has said, 'I deal according to the thinking of My believing servant toward Me. I am good to him if he thinks good about Me and I am harmful to him"
+],
+"v": 1
+},
+{
+"id": "dua-ya-man-arjuhu",
+"on": "2026-12-13T20:49:54+08:00",
+"t": "Dua Ya Man Arjuhu | دعاء يا من أرجوه",
+"u": "https://www.instagram.com/reel/Dg46ok1qXO6/",
+"x": [
+"The daily dua of Rajab. Imam Ja'far al-Sadiq (as) taught it to be recited every day of this month, after every salah.",
+"\"O You from whom I hope for every good, and from whose anger I feel safe at every evil.\"",
+"Read it with me after your next salah, and send it to"
+],
+"ar": 1,
+"v": 1,
+"dua": "arjuhu"
+},
+{
+"id": "B-01",
+"on": "2026-12-13T20:00:12+08:00",
+"t": "3 short reads on Imam al-Baqir (a)",
+"u": "https://www.instagram.com/p/Dg41AePoItf/"
+},
+{
+"id": "M-01",
+"on": "2026-12-12T20:40:20+08:00",
+"t": "Most of us only start getting ready for Shahr Ramadan once it arrives",
+"u": "https://www.instagram.com/p/Dg2UzHqodhI/",
+"x": [
+"And by the time we're ready, it's the last ten nights",
+"Rajab is where your preparation for Shahr Ramadan actually starts.",
+"Rajab: forgiveness. Clean the slate.\nSha'ban: take it a bit more seriously. More duas, more a'mal.\nShahr Ramadan: you're ready from the very first night, not just the last ten.",
+"Now imagine reaching Laylat al-Qadr having prepared since Rajab. That sweetness, subhanallah.",
+"So when should the spiritual preparation for Shahr Ramadan start?"
+]
+},
+{
+"id": "SH-01",
+"on": "2026-12-12T00:37:08+08:00",
+"t": "The Trustee of Allah",
+"u": "https://www.instagram.com/p/Dg0LHadFI53/"
+},
+{
+"id": "S-03",
+"on": "2026-12-11T11:32:39+08:00",
+"t": "Food in the West: do I check the ingredients?",
+"u": "https://www.instagram.com/p/DgyxVtmjSK8/",
+"go": [
+"Read it on sistani.org",
+"https://www.sistani.org/english/qa/15241/"
+],
+"learn": 1
+}
+];
