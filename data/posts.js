@@ -1,6 +1,19 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "NJ-13",
+"on": "2026-12-25T12:00:30+08:00",
+"t": "The shabbak you hold when you visit Imam Ali (as) took 5 years to make",
+"u": "https://www.instagram.com/p/DhW3prUDaCw/",
+"x": [
+"It was made in India from silver and gold, a gift from Taher Saifuddin, the leader of the Bohra community. It was unveiled on 13 Rajab 1361 (1942), the birthday of Imam Ali (as)."
+],
+"src": [
+"imamali.net, the official site of the shrine",
+"Photo: imamali.net"
+]
+},
+{
 "id": "SITE-01",
 "on": "2026-12-25T11:56:51+08:00",
 "t": "My link in bio is now a street",
