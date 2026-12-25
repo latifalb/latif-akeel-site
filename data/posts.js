@@ -1,6 +1,19 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "SITE-01",
+"on": "2026-12-25T11:56:51+08:00",
+"t": "My link in bio is now a street",
+"u": "https://www.instagram.com/reel/DhW3J0cBuJP/",
+"x": [
+"Open it and my newest post is on the board, with its links right under it. Keep walking and there's a shop for books, one for podcasts, one for apps and one for the kids. Everything in the windows comes from my posts, and some of it came from your comments.",
+"Then there's Rajab. 30 nights, 30 lanterns. Tick what you did and that night's lantern lights up. The acts and duas are from Mafatih al-Jinan.",
+"It's free. Which shop would you walk into first?",
+"Recitation: the dua for the days of Rajab, by Mirza Hussain Kadhim."
+],
+"v": 1
+},
+{
 "id": "SO-19",
 "on": "2026-12-25T08:35:50+08:00",
 "t": "5 Shia YouTube channels to put on for your kids",
