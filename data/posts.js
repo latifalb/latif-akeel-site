@@ -1,6 +1,17 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "M-02",
+"on": "2026-12-25T15:01:15+08:00",
+"t": "You're reading Dua Kumayl, and you're thinking: when does this finish?",
+"u": "https://www.instagram.com/p/DhXMVebFW_O/",
+"x": [
+"One of the manners of dua is to turn to Allah before you begin, and to stay with Him the whole way through. Don't call on Him while your mind is scattered.",
+"Imam al-Sadiq (a) said Allah does not answer a dua that comes from a heedless heart. So turn to Him with your heart, then be certain of the answer.",
+"From a short talk by Sayyid Muhammad Badr al-Din (@mhmd_badredine), retold in English.\nHadiths: al-Kafi, vol. 2, Book of Dua, chapter on turning attentively to dua, hadiths 1 to 3."
+]
+},
+{
 "id": "NJ-13",
 "on": "2026-12-25T12:00:30+08:00",
 "t": "The shabbak you hold when you visit Imam Ali (as) took 5 years to make",
