@@ -1,6 +1,17 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "C-12",
+"on": "2026-12-25T21:31:41+08:00",
+"t": "Who can you trust with a hadith?",
+"u": "https://www.instagram.com/p/DhX5AMeoBrs/",
+"go": [
+"Watch the full talk",
+"https://www.youtube.com/watch?v=Q3EvRUSgoEg"
+],
+"learn": 1
+},
+{
 "id": "M-02",
 "on": "2026-12-25T15:01:15+08:00",
 "t": "You're reading Dua Kumayl, and you're thinking: when does this finish?",

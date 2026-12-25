@@ -257,5 +257,46 @@ const LEARN = [
 "u": "https://www.instagram.com/reel/DhP8f0JQ3VN/",
 "v": 1,
 "img": "l_C-05.jpg"
+},
+{
+"id": "C-12",
+"on": "2026-12-25",
+"t": "Who can you trust with a hadith?",
+"by": "Shaykh Ahmad Salman",
+"book": "A debate on the Companions",
+"q": "If he was not a Companion and he kept drinking, would you accept his hadith? You would not. So why do I accept it once he is a Companion?",
+"ref": "Shaykh Ahmad Salman, debate with Shaykh Farid al-Baji, 77:16-77:35",
+"s": [
+{
+"t": "Someone upright",
+"x": "Before hadith scholars accept a report, they check the person passing it on.\n\nThe classic Sunni definition: he does his duties and **avoids the grave sins that cost him his uprightness.**\n\nSo what about a man who keeps drinking wine?",
+"f": "Al-Kifaya by al-Khatib al-Baghdadi, p. 80"
+},
+{
+"t": "His hadith is not accepted",
+"x": "Simple enough. But in a debate with the Sunni scholar Shaykh Farid al-Baji, Shaykh Ahmad Salman changed one detail.\n\n**What if that man was a Companion of the Prophet (s)?**\n\nIs he still upright? Is his hadith still accepted?"
+},
+{
+"t": "Did that ever happen?",
+"x": "The host asked Shaykh Farid: is it proven in Sunni sources that some Companions drank?\n\n**\"It is reported, yes. Authentic and established.\"**\n\nHe named al-Walid ibn Uqba, and said the cases were few: dozens, out of 120,000 Companions.\n\nSo how are they still upright?",
+"f": "Al-Walid's punishment for drinking: Sahih Muslim 1707a, Sahih al-Bukhari 3696"
+},
+{
+"t": "One sin does not cancel it",
+"x": "That was Shaykh Farid's answer. If a person is mostly steadfast, a sin does not take away his faith or his uprightness. And Allah promised the Companions forgiveness.\n\nShaykh Ahmad replied:\n\n**\"The question was not about faith. It was about uprightness.\"**"
+},
+{
+"t": "Then he asked this",
+"x": "\"I am not talking about someone who drank once.\n\nIf he was not a Companion and he kept drinking, would you accept his hadith? You would not.\n\n**So why do I accept it once he is a Companion?\"**"
+},
+{
+"t": "So who can you trust?",
+"x": "The Shia do not say all the Companions were bad. \"God forbid,\" says Shaykh Ahmad. They were like any society: some truthful, some not.\n\nSo one rule for everyone.\n\n**Look at how a person lived, not only at who he met.**"
+}
+],
+"src": "Retold in English from Shaykh Ahmad Salman's debate with Shaykh Farid al-Baji, In'ikas, part 1.",
+"u": "https://www.youtube.com/watch?v=Q3EvRUSgoEg",
+"v": 1,
+"img": "l_C-12.jpg"
 }
 ];
