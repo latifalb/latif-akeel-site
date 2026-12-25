@@ -1,6 +1,12 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "SO-21",
+"on": "2026-12-26T06:02:22+08:00",
+"t": "7 free ways to understand the Quran",
+"u": "https://www.instagram.com/p/DhYzcV0nZu6/"
+},
+{
 "id": "NA-06",
 "on": "2026-12-25T23:00:29+08:00",
 "t": "سنة ١٩٨٦ أنزل النظام البعثي البائد الإكليل الشعاعي من أعلى قبّة الإمام علي (ع) وغيّبه، ولا يُعرف مكانه إلى اليوم",

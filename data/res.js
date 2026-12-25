@@ -1,5 +1,5 @@
 /* The shelves: Latif's picks, from his posts. Built by build_data.py. */
-const SHEETS = {"covers": {"cols": 8, "rows": 3, "w": 168, "h": 244}, "books": {"cols": 6, "rows": 2, "w": 210, "h": 305}, "pubs": {"cols": 5, "rows": 4, "w": 200, "h": 250}, "pods": {"cols": 6, "rows": 8, "w": 288, "h": 162}, "icons": {"cols": 7, "rows": 4, "w": 300, "h": 300, "x": "webp"}, "kids": {"cols": 8, "rows": 3, "w": 200, "h": 250}, "kidtv": {"cols": 6, "rows": 3, "w": 288, "h": 162}};
+const SHEETS = {"covers": {"cols": 8, "rows": 3, "w": 168, "h": 244}, "books": {"cols": 6, "rows": 3, "w": 210, "h": 305}, "pubs": {"cols": 5, "rows": 4, "w": 200, "h": 250}, "pods": {"cols": 6, "rows": 8, "w": 288, "h": 162}, "icons": {"cols": 7, "rows": 4, "w": 300, "h": 300, "x": "webp"}, "kids": {"cols": 8, "rows": 3, "w": 200, "h": 250}, "kidtv": {"cols": 6, "rows": 3, "w": 288, "h": 162}};
 const SHOPS = [
 {
 "id": "books",
@@ -76,6 +76,83 @@ const SHOPS = [
 "From the posts",
 [
 {
+"k": "o:SO-21:0",
+"n": "Tafsir al-Mizan",
+"p": "Allamah Tabataba'i",
+"d": "All 114 surahs",
+"u": "https://almizan.org",
+"c": 1,
+"f": "SO-21",
+"g": "Get the book",
+"i": 0
+},
+{
+"k": "o:SO-21:1",
+"n": "The Qur'an: An Explanatory Translation",
+"p": "Sayyid Muhammad Rizvi",
+"d": "Free online and in the app",
+"u": "https://alquran.ca/chapters",
+"c": 1,
+"f": "SO-21",
+"g": "Get the book",
+"i": 1
+},
+{
+"k": "o:SO-21:2",
+"n": "Tafsir al-Tasnim",
+"p": "Ayatollah Jawadi Amuli",
+"d": "Al-Fatiha and key verses so far",
+"u": "https://altasnim.org",
+"c": 1,
+"f": "SO-21",
+"g": "Get the book",
+"i": 2
+},
+{
+"k": "o:SO-21:3",
+"n": "The Pooya commentary",
+"p": "Ayatollah Mahdi Pooya and S.V. Mir Ahmed Ali",
+"d": "All 30 juz",
+"u": "https://al-islam.org/person/mirza-mahdi-pooya",
+"c": 1,
+"f": "SO-21",
+"g": "Read it free",
+"i": 3
+},
+{
+"k": "o:SO-21:4",
+"n": "The Illuminating Lantern",
+"p": "Shaykh Habib al-Kadhimi",
+"d": "Juz 30",
+"u": "https://al-islam.org/illuminating-lantern-exposition-subtleties-quran-part-thirty-habib-al-kazimi",
+"c": 1,
+"f": "SO-21",
+"g": "Read it free",
+"i": 4
+},
+{
+"k": "o:SO-21:5",
+"n": "Tafsir Tadabbur",
+"p": "The World Federation",
+"d": "Free app, al-Fatiha and Juz 25 to 30 so far",
+"u": "https://apps.apple.com/us/app/tafsir-tadabbur-al-quran/id6760207918",
+"c": 1,
+"f": "SO-21",
+"g": "Get the book",
+"i": 5
+},
+{
+"k": "o:SO-21:6",
+"n": "Quran Hadi",
+"p": "English and Arabic apps",
+"d": "Free, tafsir on every verse",
+"u": "https://hadiapp.net/quran-english/",
+"c": 1,
+"f": "SO-21",
+"g": "Get the book",
+"i": 6
+},
+{
 "k": "o:B-02:0",
 "n": "The Life of the Commander of the Faithful",
 "p": "Shaykh al-Mufid",
@@ -84,7 +161,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-02",
 "g": "Read it free",
-"i": 0
+"i": 7
 },
 {
 "k": "o:B-02:1",
@@ -95,7 +172,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-02",
 "g": "Read it free",
-"i": 1
+"i": 8
 },
 {
 "k": "o:B-02:2",
@@ -106,7 +183,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-02",
 "g": "Read it free",
-"i": 2
+"i": 9
 },
 {
 "k": "o:BS-SECOND-CHANCE:0",
@@ -116,7 +193,7 @@ const SHOPS = [
 "c": 1,
 "f": "BS-SECOND-CHANCE",
 "g": "Get the book",
-"i": 3
+"i": 10
 },
 {
 "k": "o:B-01:0",
@@ -127,7 +204,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-01",
 "g": "Read it free",
-"i": 4
+"i": 11
 },
 {
 "k": "o:B-01:1",
@@ -138,7 +215,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-01",
 "g": "Read it free",
-"i": 5
+"i": 12
 },
 {
 "k": "o:B-01:2",
@@ -149,7 +226,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-01",
 "g": "Read it free",
-"i": 6
+"i": 13
 },
 {
 "k": "o:SH-01:0",
@@ -159,7 +236,7 @@ const SHOPS = [
 "c": 1,
 "f": "SH-01",
 "g": "Get the book",
-"i": 7
+"i": 14
 }
 ]
 ],
