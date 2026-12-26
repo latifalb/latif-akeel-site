@@ -1,6 +1,21 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "NJ-01",
+"on": "2026-12-26T12:00:30+08:00",
+"t": "There is a message on the minarets of Imam Ali (as) that almost nobody notices",
+"u": "https://www.instagram.com/p/DhZccZwDSlU/",
+"x": [
+"Small gold plates on the two minarets have words cut right through them. One reads \"praise for its completion\". The others join up across the two minarets: \"Say, giving the date: great fortune.\"",
+"This is an old Arabic art. Every letter has a number, so a poet could hide a year inside a phrase. Add up the letters of \"great fortune\" and you get 1156, the Islamic year the gold was finished (1743)."
+],
+"src": [
+"Tarikh al-Marqad al-Alawi al-Mutahhar (تاريخ المرقد العلوي المطهر) by Dr Abdulhadi al-Ibrahimi, Najaf, 2025, pp. 187-188, as cited by imamali.net, the official site of the shrine",
+"Dr Abdulhadi al-Ibrahimi, historian of the shrine, on the Najaf Time podcast (بتوقيت النجف)",
+"Photo: almerja.com"
+]
+},
+{
 "id": "SO-21",
 "on": "2026-12-26T06:02:22+08:00",
 "t": "7 free ways to understand the Quran",
