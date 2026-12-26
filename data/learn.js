@@ -298,5 +298,54 @@ const LEARN = [
 "u": "https://www.youtube.com/watch?v=Q3EvRUSgoEg",
 "v": 1,
 "img": "l_C-12.jpg"
+},
+{
+"id": "C-07",
+"on": "2026-12-26",
+"t": "What if someone insults Imam Ali (as)?",
+"by": "Shaykh Hadi Al Radi",
+"book": "Ahl al-Bayt's (a) manners",
+"q": "I pass by him, greet him with salam, and shake his hand.",
+"ref": "Imam al-Sadiq (as), al-Mahasin, p. 259",
+"s": [
+{
+"t": "\"You would bite his nose off\"",
+"x": "Imam al-Sadiq (as) said to his companion Ibn Muskan:\n\n\"I think if someone insulted Ali in front of you, and you could bite his nose off, **you would do it.**\"\n\nHe answered: \"Yes, by Allah. That is how I am, and so is my family.\"\n\nThey loved Imam Ali (as) too much to hear a word against him. Was the Imam pleased?",
+"f": "Al-Mahasin, p. 259. Bihar al-Anwar, vol. 72, p. 399"
+},
+{
+"t": "He said: \"Don't do it\"",
+"x": "\"By Allah, I sometimes hear a man insulting Ali, with **only a pillar between me and him.** So I stay behind it.\"\n\nThe Shaykh explains that insulting Imam Ali (as) had become normal. People grew up with it and grew old with it.\n\nSo what did the Imam do after his prayer?",
+"f": "Al-Mahasin, p. 259. Bihar al-Anwar, vol. 72, p. 399"
+},
+{
+"t": "He shook the man's hand",
+"x": "\"When I finish my prayer, I pass by him, **greet him with salam, and shake his hand.**\"\n\nThat man had just insulted the Imam's own forefather.\n\nThe Shaykh says: these are the manners of Ahl al-Bayt (a), and this is how we should treat others.\n\nBut what if we are the ones in the right?",
+"f": "Al-Mahasin, p. 259. Bihar al-Anwar, vol. 72, p. 399"
+},
+{
+"t": "Two Companions asked that",
+"x": "Hujr ibn Adi and Amr ibn al-Hamiq were openly cursing the people of Sham. Imam Ali (as) told them to stop.\n\n\"Are we not right?\" **\"Yes.\"**\n\n\"Are they not wrong?\" **\"Yes.\"**\n\n\"Then why did you stop us?\"",
+"f": "Waq'at Siffin, p. 103"
+},
+{
+"t": "He wanted better words",
+"x": "\"I did not like for you to be **people who curse and insult.**\"\n\nHe told them to describe what those people actually did instead: they did this, and they did that.\n\nThat, he said, is more correct, and makes your case stronger.\n\nThen he gave them something to say in place of the curse.",
+"f": "Waq'at Siffin, p. 103"
+},
+{
+"t": "A dua for them",
+"x": "\"O Allah, **spare our blood and their blood.** Make peace between us and them. **Guide them** out of their misguidance, until those who don't know the truth come to know it.\"\n\nHe said: \"This is dearer to me, and better for you.\"\n\nThey replied: \"We accept your advice.\"",
+"f": "Waq'at Siffin, p. 103 (dua shortened)"
+},
+{
+"t": "So what if it happens to you?",
+"x": "**Don't attack him.** Imam al-Sadiq (as) gave salam.\n\n**Say what is true,** without insults.\n\n**Ask Allah to guide him.** Imam Ali (as) taught us the words.\n\n**Loving Imam Ali (as) means acting in a way that he is pleased with.**"
+}
+],
+"src": "Retold in English from a talk by Shaykh Hadi Al Radi, Fajr Ashura Cultural Centre.",
+"u": "https://youtu.be/Y5J1UwpuDlE",
+"v": 1,
+"img": "l_C-07.jpg"
 }
 ];

@@ -1,6 +1,17 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "C-07",
+"on": "2026-12-26T21:31:49+08:00",
+"t": "What if someone insults Imam Ali (as)?",
+"u": "https://www.instagram.com/p/Dhad0k-IfSY/",
+"go": [
+"Watch the full talk",
+"https://youtu.be/Y5J1UwpuDlE"
+],
+"learn": 1
+},
+{
 "id": "SO-12",
 "on": "2026-12-26T20:05:02+08:00",
 "t": "خمس قنوات يوتيوب تستحق المشاهدة، فيها محتوى نافع ومحاضرات لنخبة من العلماء",
