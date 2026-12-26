@@ -1,5 +1,5 @@
 /* The shelves: Latif's picks, from his posts. Built by build_data.py. */
-const SHEETS = {"covers": {"cols": 8, "rows": 3, "w": 168, "h": 244}, "books": {"cols": 6, "rows": 3, "w": 210, "h": 305}, "pubs": {"cols": 5, "rows": 4, "w": 200, "h": 250}, "pods": {"cols": 6, "rows": 8, "w": 288, "h": 162}, "icons": {"cols": 7, "rows": 4, "w": 300, "h": 300, "x": "webp"}, "kids": {"cols": 8, "rows": 3, "w": 200, "h": 250}, "kidtv": {"cols": 6, "rows": 3, "w": 288, "h": 162}};
+const SHEETS = {"covers": {"cols": 8, "rows": 3, "w": 168, "h": 244}, "books": {"cols": 6, "rows": 3, "w": 210, "h": 305}, "pubs": {"cols": 5, "rows": 4, "w": 200, "h": 250}, "pods": {"cols": 6, "rows": 8, "w": 288, "h": 162}, "chan": {"cols": 6, "rows": 3, "w": 288, "h": 162}, "icons": {"cols": 7, "rows": 4, "w": 300, "h": 300, "x": "webp"}, "kids": {"cols": 8, "rows": 3, "w": 200, "h": 250}, "kidtv": {"cols": 6, "rows": 3, "w": 288, "h": 162}};
 const SHOPS = [
 {
 "id": "books",
@@ -304,7 +304,8 @@ const SHOPS = [
 "c": 1,
 "s": [
 "pods",
-"pods"
+"pods",
+"chan"
 ],
 "l": [
 [
@@ -469,6 +470,61 @@ const SHOPS = [
 "f": "SO-06",
 "ar": 1,
 "i": 45
+}
+]
+],
+[
+"YouTube",
+[
+{
+"k": "c:jalsat",
+"n": "جلسات فكرية",
+"d": "جلسات في العقيدة والفكر وقضايا العصر",
+"c": 3,
+"u": "https://www.youtube.com/@jalsatfekria",
+"f": "SO-12",
+"ar": 1,
+"i": 0
+},
+{
+"k": "c:fajr",
+"n": "فجر عاشوراء",
+"d": "مواعظ أسبوعية وسيرة أهل البيت (ع)",
+"c": 3,
+"u": "https://www.youtube.com/@fajrashura",
+"f": "SO-12",
+"ar": 1,
+"i": 3
+},
+{
+"k": "c:madr",
+"n": "مدرك",
+"d": "محاضرات ودورات للباحثين وطلبة العلم",
+"c": 3,
+"u": "https://www.youtube.com/@madrkiq",
+"f": "SO-12",
+"ar": 1,
+"i": 6
+},
+{
+"k": "c:mahdi",
+"n": "مركز الإمام المهدي",
+"d": "كل ما يخص الإمام المهدي (عج)",
+"c": 3,
+"u": "https://www.youtube.com/@tvmahdi",
+"f": "SO-12",
+"ar": 1,
+"i": 9
+},
+{
+"k": "c:rawad",
+"n": "روّاد",
+"d": "لإعداد الخطباء والمبلّغين",
+"c": 3,
+"u": "https://www.youtube.com/@-rawadfoundation",
+"f": "SO-12",
+"ar": 1,
+"i": 12
 }
 ]
 ]

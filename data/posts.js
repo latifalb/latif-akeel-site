@@ -1,6 +1,13 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "SO-12",
+"on": "2026-12-26T20:05:02+08:00",
+"t": "خمس قنوات يوتيوب تستحق المشاهدة، فيها محتوى نافع ومحاضرات لنخبة من العلماء",
+"u": "https://www.instagram.com/p/DhaT4giIOlw/",
+"ar": 1
+},
+{
 "id": "NJ-01",
 "on": "2026-12-26T12:00:30+08:00",
 "t": "There is a message on the minarets of Imam Ali (as) that almost nobody notices",
