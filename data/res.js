@@ -1,5 +1,5 @@
 /* The shelves: Latif's picks, from his posts. Built by build_data.py. */
-const SHEETS = {"covers": {"cols": 8, "rows": 3, "w": 168, "h": 244}, "books": {"cols": 6, "rows": 3, "w": 210, "h": 305}, "pubs": {"cols": 5, "rows": 4, "w": 200, "h": 250}, "pods": {"cols": 6, "rows": 8, "w": 288, "h": 162}, "chan": {"cols": 6, "rows": 3, "w": 288, "h": 162}, "icons": {"cols": 7, "rows": 4, "w": 300, "h": 300, "x": "webp"}, "kids": {"cols": 8, "rows": 3, "w": 200, "h": 250}, "kidtv": {"cols": 6, "rows": 3, "w": 288, "h": 162}};
+const SHEETS = {"covers": {"cols": 8, "rows": 3, "w": 168, "h": 244}, "books": {"cols": 6, "rows": 3, "w": 210, "h": 305}, "pubs": {"cols": 5, "rows": 4, "w": 200, "h": 250}, "pods": {"cols": 6, "rows": 8, "w": 288, "h": 162}, "chan": {"cols": 6, "rows": 3, "w": 288, "h": 162}, "icons": {"cols": 7, "rows": 4, "w": 300, "h": 300, "x": "webp"}, "kids": {"cols": 8, "rows": 3, "w": 200, "h": 250}, "kidtv": {"cols": 6, "rows": 5, "w": 288, "h": 162}};
 const SHOPS = [
 {
 "id": "books",
@@ -1180,13 +1180,58 @@ const SHOPS = [
 "YouTube",
 [
 {
+"k": "c:pearls",
+"n": "Pearls of Light",
+"d": "Mehdi and Layla ask the big questions",
+"c": 3,
+"u": "https://www.youtube.com/@PearlsofLight",
+"f": "SO-23",
+"i": 0
+},
+{
+"k": "c:sktv",
+"n": "Shia Kids TV",
+"d": "Cartoons, nasheeds and duas on the Ahlulbayt (as)",
+"c": 3,
+"u": "https://www.youtube.com/@shiakidstv",
+"f": "SO-23",
+"i": 3
+},
+{
+"k": "c:momin",
+"n": "Little Mo'mins Publishing",
+"d": "Story time from their books on the Imams (as)",
+"c": 3,
+"u": "https://www.youtube.com/@LMPublishing14",
+"f": "SO-23",
+"i": 6
+},
+{
+"k": "c:mlm",
+"n": "Mindful Little Muslims",
+"d": "The 12 Imams on the Bus, and more rhymes",
+"c": 3,
+"u": "https://www.youtube.com/@MindfulLittleMuslims",
+"f": "SO-23",
+"i": 9
+},
+{
+"k": "c:sabeel",
+"n": "Sabeel Toons",
+"d": "Rhymes in English and Urdu",
+"c": 3,
+"u": "https://www.youtube.com/@SabeelToonsOfficial",
+"f": "SO-23",
+"i": 12
+},
+{
 "k": "c:huda",
 "n": "Huda Kidz TV",
 "d": "Ali and Zahra step into stories of the Ahlulbayt (as)",
 "c": 3,
 "u": "https://www.youtube.com/@HudaKidzTV",
 "f": "SO-19",
-"i": 0
+"i": 15
 },
 {
 "k": "c:fatimiyah",
@@ -1195,7 +1240,7 @@ const SHOPS = [
 "c": 3,
 "u": "https://www.youtube.com/@Fatimiyah_Animations",
 "f": "SO-19",
-"i": 3
+"i": 18
 },
 {
 "k": "c:lfk",
@@ -1204,7 +1249,7 @@ const SHOPS = [
 "c": 3,
 "u": "https://www.youtube.com/@LadyFatemahKidsTV",
 "f": "SO-19",
-"i": 6
+"i": 21
 },
 {
 "k": "c:kisa",
@@ -1213,7 +1258,7 @@ const SHOPS = [
 "c": 3,
 "u": "https://www.youtube.com/@KisaKids",
 "f": "SO-19",
-"i": 9
+"i": 24
 },
 {
 "k": "c:faraj",
@@ -1222,7 +1267,7 @@ const SHOPS = [
 "c": 3,
 "u": "https://www.youtube.com/@farajkids",
 "f": "SO-19",
-"i": 12
+"i": 27
 }
 ]
 ]

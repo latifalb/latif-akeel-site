@@ -1,6 +1,12 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "SO-23",
+"on": "2026-12-27T06:01:59+08:00",
+"t": "5 more Shia YouTube channels for your kids. Part 2, with the ones you sent us",
+"u": "https://www.instagram.com/p/DhbYMPDGWYR/"
+},
+{
 "id": "NA-09",
 "on": "2026-12-26T23:55:24+08:00",
 "t": "لشرفة المؤذّن في مئذنتي الإمام علي (ع) اثنتا عشرة نافذة، يشير عددها إلى أئمتنا المعصومين عليهم السلام",
