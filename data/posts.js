@@ -1,6 +1,13 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "SO-26",
+"on": "2026-12-28T04:02:17+08:00",
+"t": "٦ برامج هادفة لأطفالكم، كلها مجانية على يوتيوب",
+"u": "https://www.instagram.com/p/DhdvSV2nY9j/",
+"ar": 1
+},
+{
 "id": "NA-12",
 "on": "2026-12-27T23:55:25+08:00",
 "t": "لماذا المرايا في حرم الإمام علي (ع)؟",
