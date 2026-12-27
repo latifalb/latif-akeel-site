@@ -1,6 +1,13 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "SO-22",
+"on": "2026-12-27T15:01:54+08:00",
+"t": "٥ بودكاستات شيعية على يوتيوب تستحق المتابعة، الجزء الثالث من تعليقاتكم واختياراتنا",
+"u": "https://www.instagram.com/p/DhcV-vDFVBq/",
+"ar": 1
+},
+{
 "id": "NJ-04",
 "on": "2026-12-27T12:00:28+08:00",
 "t": "You have seen the grapes. Now look higher, at the gold crown of the shabbak",

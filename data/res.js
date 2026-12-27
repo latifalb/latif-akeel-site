@@ -1,5 +1,5 @@
 /* The shelves: Latif's picks, from his posts. Built by build_data.py. */
-const SHEETS = {"covers": {"cols": 8, "rows": 3, "w": 168, "h": 244}, "books": {"cols": 6, "rows": 3, "w": 210, "h": 305}, "pubs": {"cols": 5, "rows": 4, "w": 200, "h": 250}, "pods": {"cols": 6, "rows": 8, "w": 288, "h": 162}, "chan": {"cols": 6, "rows": 3, "w": 288, "h": 162}, "icons": {"cols": 7, "rows": 4, "w": 300, "h": 300, "x": "webp"}, "kids": {"cols": 8, "rows": 3, "w": 200, "h": 250}, "kidtv": {"cols": 6, "rows": 5, "w": 288, "h": 162}};
+const SHEETS = {"covers": {"cols": 8, "rows": 3, "w": 168, "h": 244}, "books": {"cols": 6, "rows": 3, "w": 210, "h": 305}, "pubs": {"cols": 5, "rows": 4, "w": 200, "h": 250}, "pods": {"cols": 6, "rows": 11, "w": 288, "h": 162}, "chan": {"cols": 6, "rows": 3, "w": 288, "h": 162}, "icons": {"cols": 7, "rows": 4, "w": 300, "h": 300, "x": "webp"}, "kids": {"cols": 8, "rows": 3, "w": 200, "h": 250}, "kidtv": {"cols": 6, "rows": 5, "w": 288, "h": 162}};
 const SHOPS = [
 {
 "id": "books",
@@ -362,6 +362,56 @@ const SHOPS = [
 "Arabic",
 [
 {
+"k": "p:ubur",
+"n": "عبور من أفريقيا",
+"d": "علماء من أفريقيا يروون قصة تشيّعهم",
+"c": 3,
+"u": "https://www.youtube.com/@sh_muhammad_qomi_kenya",
+"f": "SO-22",
+"ar": 1,
+"i": 15
+},
+{
+"k": "p:rawad",
+"n": "رواد",
+"d": "المنبر والتبليغ مع نخبة من المشايخ",
+"c": 3,
+"u": "https://www.youtube.com/@-rawadfoundation/search?query=%D8%A8%D9%88%D8%AF%D9%83%D8%A7%D8%B3%D8%AA",
+"f": "SO-22",
+"ar": 1,
+"i": 18
+},
+{
+"k": "p:h61",
+"n": "٦١ هـ",
+"d": "القصيدة والإنتاج الحسيني",
+"c": 3,
+"u": "https://www.youtube.com/playlist?list=PLn3t7Wp7SuOFLcVJ2j0T8BskHOgIw8E1V",
+"f": "SO-22",
+"ar": 1,
+"i": 21
+},
+{
+"k": "p:damgha",
+"n": "دمغة",
+"d": "أفكار وتجارب مع باقر عبدالكريم",
+"c": 3,
+"u": "https://www.youtube.com/@maprintfinger",
+"f": "SO-22",
+"ar": 1,
+"i": 24
+},
+{
+"k": "p:wy",
+"n": "وياكم",
+"d": "الدين والأسرة والمجتمع، من البحرين",
+"c": 3,
+"u": "https://www.youtube.com/playlist?list=PLPeKclGCsrUn0ODifG5XbaIuPRM4JsMuk",
+"f": "SO-22",
+"ar": 1,
+"i": 27
+},
+{
 "k": "p:hira",
 "n": "حيرة",
 "d": "الفكر والفلسفة مع الشيخ هادي اللواتي",
@@ -369,7 +419,7 @@ const SHOPS = [
 "u": "https://www.youtube.com/@Hira-Hadi",
 "f": "SO-10",
 "ar": 1,
-"i": 15
+"i": 30
 },
 {
 "k": "p:tasnim",
@@ -379,7 +429,7 @@ const SHOPS = [
 "u": "https://www.youtube.com/playlist?list=PLxDVYJ08V_2r3I9rJs9ZbAqsXNXiS1VFr",
 "f": "SO-10",
 "ar": 1,
-"i": 18
+"i": 33
 },
 {
 "k": "p:maeen",
@@ -389,7 +439,7 @@ const SHOPS = [
 "u": "https://www.youtube.com/@ma3een",
 "f": "SO-10",
 "ar": 1,
-"i": 21
+"i": 36
 },
 {
 "k": "p:mu",
@@ -399,7 +449,7 @@ const SHOPS = [
 "u": "https://www.youtube.com/@Muthaqaf313",
 "f": "SO-10",
 "ar": 1,
-"i": 24
+"i": 39
 },
 {
 "k": "p:sirat",
@@ -409,7 +459,7 @@ const SHOPS = [
 "u": "https://www.youtube.com/playlist?list=PLvj6TD61dCDi-zXRYyE_idLBwF-uGFJ1n",
 "f": "SO-10",
 "ar": 1,
-"i": 27
+"i": 42
 },
 {
 "k": "p:hujjah",
@@ -419,7 +469,7 @@ const SHOPS = [
 "u": "https://www.youtube.com/@Al-Hujjah_Podcast",
 "f": "SO-10",
 "ar": 1,
-"i": 30
+"i": 45
 },
 {
 "k": "p:shaq",
@@ -429,7 +479,7 @@ const SHOPS = [
 "u": "https://www.youtube.com/@AhmadSeddiq",
 "f": "SO-06",
 "ar": 1,
-"i": 33
+"i": 48
 },
 {
 "k": "p:najaf",
@@ -439,7 +489,7 @@ const SHOPS = [
 "u": "https://www.youtube.com/@najaf.time0",
 "f": "SO-06",
 "ar": 1,
-"i": 36
+"i": 51
 },
 {
 "k": "p:qaida",
@@ -449,7 +499,7 @@ const SHOPS = [
 "u": "https://www.youtube.com/playlist?list=PLd8ISZnHEDu0",
 "f": "SO-06",
 "ar": 1,
-"i": 39
+"i": 54
 },
 {
 "k": "p:hynama",
@@ -459,7 +509,7 @@ const SHOPS = [
 "u": "https://www.youtube.com/@HYNAMA",
 "f": "SO-06",
 "ar": 1,
-"i": 42
+"i": 57
 },
 {
 "k": "p:kash",
@@ -469,7 +519,7 @@ const SHOPS = [
 "u": "https://www.youtube.com/@KashkoolBahrani",
 "f": "SO-06",
 "ar": 1,
-"i": 45
+"i": 60
 }
 ]
 ],
