@@ -1,6 +1,12 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "SO-24",
+"on": "2026-12-28T06:01:57+08:00",
+"t": "5 more Shia book publishers worth a follow. Part 2",
+"u": "https://www.instagram.com/p/Dhd8-9qnXmi/"
+},
+{
 "id": "SO-26",
 "on": "2026-12-28T04:02:17+08:00",
 "t": "٦ برامج هادفة لأطفالكم، كلها مجانية على يوتيوب",

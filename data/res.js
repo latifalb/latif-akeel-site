@@ -1,5 +1,5 @@
 /* The shelves: Latif's picks, from his posts. Built by build_data.py. */
-const SHEETS = {"covers": {"cols": 8, "rows": 3, "w": 168, "h": 244}, "books": {"cols": 6, "rows": 4, "w": 210, "h": 305}, "pubs": {"cols": 5, "rows": 4, "w": 200, "h": 250}, "pods": {"cols": 6, "rows": 11, "w": 288, "h": 162}, "chan": {"cols": 6, "rows": 3, "w": 288, "h": 162}, "icons": {"cols": 7, "rows": 4, "w": 300, "h": 300, "x": "webp"}, "kids": {"cols": 8, "rows": 3, "w": 200, "h": 250}, "kidtv": {"cols": 6, "rows": 8, "w": 288, "h": 162}};
+const SHEETS = {"covers": {"cols": 8, "rows": 3, "w": 168, "h": 244}, "books": {"cols": 6, "rows": 4, "w": 210, "h": 305}, "pubs": {"cols": 5, "rows": 8, "w": 200, "h": 250}, "pods": {"cols": 6, "rows": 11, "w": 288, "h": 162}, "chan": {"cols": 6, "rows": 3, "w": 288, "h": 162}, "icons": {"cols": 7, "rows": 4, "w": 300, "h": 300, "x": "webp"}, "kids": {"cols": 8, "rows": 3, "w": 200, "h": 250}, "kidtv": {"cols": 6, "rows": 8, "w": 288, "h": 162}};
 const SHOPS = [
 {
 "id": "books",
@@ -288,6 +288,56 @@ const SHOPS = [
 "Publishers",
 [
 {
+"k": "u:babulqaim",
+"n": "Bab Ul Qaim Publications",
+"d": "Two of the Four Books, volume by volume in English",
+"c": 4,
+"u": "https://www.instagram.com/babulqaim/",
+"ig": "babulqaim",
+"f": "SO-24",
+"i": 0
+},
+{
+"k": "u:reflect_14",
+"n": "Reflect 14",
+"d": "Shia literature, redesigned for this generation",
+"c": 4,
+"u": "https://www.instagram.com/reflect_14/",
+"ig": "reflect_14",
+"f": "SO-24",
+"i": 4
+},
+{
+"k": "u:jafari_propagation",
+"n": "JPC",
+"d": "Shia books in English and Urdu, from Mumbai",
+"c": 4,
+"u": "https://www.instagram.com/jafari_propagation/",
+"ig": "jafari_propagation",
+"f": "SO-24",
+"i": 8
+},
+{
+"k": "u:islamic_publishing_house",
+"n": "IPH",
+"d": "Translations like Sunan an-Nabi and House of Sorrows",
+"c": 4,
+"u": "https://www.instagram.com/islamic_publishing_house/",
+"ig": "islamic_publishing_house",
+"f": "SO-24",
+"i": 12
+},
+{
+"k": "u:ansariyan_publications",
+"n": "ansariyanpublications",
+"d": "A Qom publisher with a book in almost every post",
+"c": 4,
+"u": "https://www.instagram.com/ansariyan_publications/",
+"ig": "ansariyan_publications",
+"f": "SO-24",
+"i": 16
+},
+{
 "k": "u:tasneeminstitute",
 "n": "Tasneem Institute",
 "d": "11 books from trusted scholars, plus free short reads",
@@ -295,7 +345,7 @@ const SHOPS = [
 "u": "https://www.instagram.com/tasneeminstitute/",
 "ig": "tasneeminstitute",
 "f": "SO-01",
-"i": 0
+"i": 20
 },
 {
 "k": "u:alburaq.publications",
@@ -305,7 +355,7 @@ const SHOPS = [
 "u": "https://www.instagram.com/alburaq.publications/",
 "ig": "alburaq.publications",
 "f": "SO-01",
-"i": 4
+"i": 24
 },
 {
 "k": "u:sunbehindcloud",
@@ -315,7 +365,7 @@ const SHOPS = [
 "u": "https://www.instagram.com/sunbehindcloud/",
 "ig": "sunbehindcloud",
 "f": "SO-01",
-"i": 8
+"i": 28
 },
 {
 "k": "u:householdpublications",
@@ -325,7 +375,7 @@ const SHOPS = [
 "u": "https://www.instagram.com/householdpublications/",
 "ig": "householdpublications",
 "f": "SO-01",
-"i": 12
+"i": 32
 },
 {
 "k": "u:lanternpublications",
@@ -335,7 +385,7 @@ const SHOPS = [
 "u": "https://www.instagram.com/lanternpublications/",
 "ig": "lanternpublications",
 "f": "SO-01",
-"i": 16
+"i": 36
 }
 ]
 ]
