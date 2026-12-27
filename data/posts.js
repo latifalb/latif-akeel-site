@@ -1,6 +1,17 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "C-11",
+"on": "2026-12-27T21:31:40+08:00",
+"t": "Why do people leave religion?",
+"u": "https://www.instagram.com/p/DhdCmiMoBvr/",
+"go": [
+"Watch the full talk",
+"https://youtu.be/PMuzvS6KEnE"
+],
+"learn": 1
+},
+{
 "id": "BA-02",
 "on": "2026-12-27T18:31:19+08:00",
 "t": "أربعة كتب للمحقق السيد سامي البدري، كلّها متاحة مجانًا على الإنترنت",

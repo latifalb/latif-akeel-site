@@ -347,5 +347,46 @@ const LEARN = [
 "u": "https://youtu.be/Y5J1UwpuDlE",
 "v": 1,
 "img": "l_C-07.jpg"
+},
+{
+"id": "C-11",
+"on": "2026-12-27",
+"t": "Why do people leave religion?",
+"by": "Sayyid Rashid al-Husayni",
+"book": "losing faith",
+"q": "Know the truth, and you will know its people.",
+"ref": "Imam Ali (as), Bihar al-Anwar, vol. 65, p. 120",
+"s": [
+{
+"t": "More hurt than doubt",
+"x": "Some people leave because they have real questions about God.\n\nBut Sayyid Rashid al‑Husayni believes that in our communities, **more than 70% of atheism comes from how people feel,** because of something they went through.\n\nSo what happened to them?"
+},
+{
+"t": "Someone religious let them down",
+"x": "They had no problem with God, or with the prophets.\n\nThen a religious friend betrayed them. Or they saw someone **use religion as a cover** to do wrong.\n\nSo they walked away from all of it.\n\nThe pain is real. But is it fair to blame the religion?"
+},
+{
+"t": "Think of a doctor",
+"x": "He gives the wrong injection, and the patient dies. **Are all doctors criminals now?**\n\nA baker cheats his customers. Are all bakers cheats?\n\nYou would say no.\n\nSo why, the Sayyid asks, do we say it about every scholar when one of them does wrong?"
+},
+{
+"t": "Then how do we judge Islam?",
+"x": "Imam Ali (as) said:\n\n**\"Know the truth, and you will know its people.\"**\n\nLearn what Islam teaches first, from the Quran and the Ahlulbayt (as). Then you can tell who is living by it and who isn't.\n\nBut what if someone is already full of doubts?",
+"f": "Bihar al-Anwar, vol. 65, p. 120"
+},
+{
+"t": "Let them ask",
+"x": "Some of us hear a question and say: \"You have no faith.\" The Sayyid says this **pushes people away.**\n\nA person can believe in God and still have a question.\n\nEven someone who denies God should be met with discussion and proof, not thrown out. The Quran itself says: **\"Bring your proof, if you are truthful.\"**",
+"f": "Quran 2:111"
+},
+{
+"t": "So why do people leave?",
+"x": "Often, because of **how we treated them.**\n\nThe Sayyid says a religion that calls for justice should produce people who are just.\n\nIf you were hurt, don't let one person take your religion from you.\n\n**And if you are religious, be the reason someone stays.**"
+}
+],
+"src": "Retold in English from a lecture by Sayyid Rashid al‑Husayni, Jalsat Fikriya.",
+"u": "https://youtu.be/PMuzvS6KEnE",
+"v": 1,
+"img": "l_C-11.jpg"
 }
 ];
