@@ -1,5 +1,5 @@
 /* The shelves: Latif's picks, from his posts. Built by build_data.py. */
-const SHEETS = {"covers": {"cols": 8, "rows": 3, "w": 168, "h": 244}, "books": {"cols": 6, "rows": 3, "w": 210, "h": 305}, "pubs": {"cols": 5, "rows": 4, "w": 200, "h": 250}, "pods": {"cols": 6, "rows": 11, "w": 288, "h": 162}, "chan": {"cols": 6, "rows": 3, "w": 288, "h": 162}, "icons": {"cols": 7, "rows": 4, "w": 300, "h": 300, "x": "webp"}, "kids": {"cols": 8, "rows": 3, "w": 200, "h": 250}, "kidtv": {"cols": 6, "rows": 5, "w": 288, "h": 162}};
+const SHEETS = {"covers": {"cols": 8, "rows": 3, "w": 168, "h": 244}, "books": {"cols": 6, "rows": 4, "w": 210, "h": 305}, "pubs": {"cols": 5, "rows": 4, "w": 200, "h": 250}, "pods": {"cols": 6, "rows": 11, "w": 288, "h": 162}, "chan": {"cols": 6, "rows": 3, "w": 288, "h": 162}, "icons": {"cols": 7, "rows": 4, "w": 300, "h": 300, "x": "webp"}, "kids": {"cols": 8, "rows": 3, "w": 200, "h": 250}, "kidtv": {"cols": 6, "rows": 5, "w": 288, "h": 162}};
 const SHOPS = [
 {
 "id": "books",
@@ -76,6 +76,50 @@ const SHOPS = [
 "From the posts",
 [
 {
+"k": "o:BA-02:0",
+"n": "صلح الإمام الحسن (ع)",
+"d": "قراءة جديدة تبيّن أنّ الصلح كان فتحًا مبينًا لمشروع الإمام علي (ع)",
+"u": "https://albadri.info/hadi/?p=1879",
+"c": 1,
+"f": "BA-02",
+"g": "Get the book",
+"ar": 1,
+"i": 0
+},
+{
+"k": "o:BA-02:1",
+"n": "شبهات وردود",
+"d": "ردّ على شبهات أحمد الكاتب حول الإمامة ووجود الإمام المهدي (عج)",
+"u": "https://albadri.info/hadi/?p=1380",
+"c": 1,
+"f": "BA-02",
+"g": "Get the book",
+"ar": 1,
+"i": 1
+},
+{
+"k": "o:BA-02:2",
+"n": "السيرة النبوية",
+"d": "سيرة النبي صلى الله عليه وآله من آبائه الكرام إلى وفاته، مع تحقيقات جديدة",
+"u": "http://albadri.info/books/seerah/index.htm",
+"c": 1,
+"f": "BA-02",
+"g": "Get the book",
+"ar": 1,
+"i": 2
+},
+{
+"k": "o:BA-02:3",
+"n": "النجف مرسى سفينة نوح (ع)",
+"d": "دراسة جديدة ترى أنّ سفينة نوح (ع) رست في النجف، في ضوء القرآن والحديث والتراث القديم",
+"u": "https://albadri.info/hadi/?p=997",
+"c": 1,
+"f": "BA-02",
+"g": "Get the book",
+"ar": 1,
+"i": 3
+},
+{
 "k": "o:SO-21:0",
 "n": "Tafsir al-Mizan",
 "p": "Allamah Tabataba'i",
@@ -84,7 +128,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Get the book",
-"i": 0
+"i": 4
 },
 {
 "k": "o:SO-21:1",
@@ -95,7 +139,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Get the book",
-"i": 1
+"i": 5
 },
 {
 "k": "o:SO-21:2",
@@ -106,7 +150,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Get the book",
-"i": 2
+"i": 6
 },
 {
 "k": "o:SO-21:3",
@@ -117,7 +161,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Read it free",
-"i": 3
+"i": 7
 },
 {
 "k": "o:SO-21:4",
@@ -128,7 +172,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Read it free",
-"i": 4
+"i": 8
 },
 {
 "k": "o:SO-21:5",
@@ -139,7 +183,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Get the book",
-"i": 5
+"i": 9
 },
 {
 "k": "o:SO-21:6",
@@ -150,7 +194,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Get the book",
-"i": 6
+"i": 10
 },
 {
 "k": "o:B-02:0",
@@ -161,7 +205,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-02",
 "g": "Read it free",
-"i": 7
+"i": 11
 },
 {
 "k": "o:B-02:1",
@@ -172,7 +216,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-02",
 "g": "Read it free",
-"i": 8
+"i": 12
 },
 {
 "k": "o:B-02:2",
@@ -183,7 +227,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-02",
 "g": "Read it free",
-"i": 9
+"i": 13
 },
 {
 "k": "o:BS-SECOND-CHANCE:0",
@@ -193,7 +237,7 @@ const SHOPS = [
 "c": 1,
 "f": "BS-SECOND-CHANCE",
 "g": "Get the book",
-"i": 10
+"i": 14
 },
 {
 "k": "o:B-01:0",
@@ -204,7 +248,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-01",
 "g": "Read it free",
-"i": 11
+"i": 15
 },
 {
 "k": "o:B-01:1",
@@ -215,7 +259,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-01",
 "g": "Read it free",
-"i": 12
+"i": 16
 },
 {
 "k": "o:B-01:2",
@@ -226,7 +270,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-01",
 "g": "Read it free",
-"i": 13
+"i": 17
 },
 {
 "k": "o:SH-01:0",
@@ -236,7 +280,7 @@ const SHOPS = [
 "c": 1,
 "f": "SH-01",
 "g": "Get the book",
-"i": 14
+"i": 18
 }
 ]
 ],
