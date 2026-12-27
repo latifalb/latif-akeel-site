@@ -1,6 +1,20 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "NJ-04",
+"on": "2026-12-27T12:00:28+08:00",
+"t": "You have seen the grapes. Now look higher, at the gold crown of the shabbak",
+"u": "https://www.instagram.com/p/DhcBO7Lodqc/",
+"x": [
+"Those are lotus flowers. The lotus floats on the water, opens at dawn and closes at sunset. Dr Abdulhadi al-Ibrahimi explains that it was chosen as a symbol of purity and perfection, which suits Imam Ali (as). The names of Allah are written on them in red ruby."
+],
+"src": [
+"Dr Abdulhadi al-Ibrahimi, historian of the shrine, on the Najaf Time podcast (بتوقيت النجف)",
+"imamali.net, the official site of the shrine",
+"Photo: imamali.net"
+]
+},
+{
 "id": "SO-23",
 "on": "2026-12-27T06:01:59+08:00",
 "t": "5 more Shia YouTube channels for your kids. Part 2, with the ones you sent us",
