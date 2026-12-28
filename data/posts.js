@@ -1,6 +1,21 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "NJ-02",
+"on": "2026-12-28T12:00:37+08:00",
+"t": "Picture the dome of Imam Ali (as) in blue",
+"u": "https://www.instagram.com/p/DhemCqvDbv8/",
+"x": [
+"That is how it looked in Safavid times, for more than 100 years. The gold came in 1743, when Nadir Shah ordered the tiles to be taken off and replaced with plates covered in gold.",
+"Did you know it was blue?"
+],
+"src": [
+"Tarikh al-Marqad al-Alawi al-Mutahhar (تاريخ المرقد العلوي المطهر) by Dr Abdulhadi al-Ibrahimi, Najaf, 2025, pp. 166-167, as cited by imamali.net, the official site of the shrine",
+"Dr Abdulhadi al-Ibrahimi, historian of the shrine, on the Najaf Time podcast (بتوقيت النجف)",
+"Photo: almerja.com"
+]
+},
+{
 "id": "SO-24",
 "on": "2026-12-28T06:01:57+08:00",
 "t": "5 more Shia book publishers worth a follow. Part 2",
