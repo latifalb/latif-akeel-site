@@ -1,6 +1,13 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "SO-13",
+"on": "2026-12-28T18:01:45+08:00",
+"t": "٦ أدوات شيعية تستحق التجربة: مكتبات وأحاديث ودروس وزيارات",
+"u": "https://www.instagram.com/p/DhfPX6SoXQQ/",
+"ar": 1
+},
+{
 "id": "SO-27",
 "on": "2026-12-28T15:01:25+08:00",
 "t": "أكثر من ١٨ ألف كتاب في هاتفك، مجانًا",
