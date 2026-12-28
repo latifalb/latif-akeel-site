@@ -388,5 +388,46 @@ const LEARN = [
 "u": "https://youtu.be/PMuzvS6KEnE",
 "v": 1,
 "img": "l_C-11.jpg"
+},
+{
+"id": "C-10",
+"on": "2026-12-28",
+"t": "How do I keep Shaytan out of my heart?",
+"by": "Shaykh Habib al-Kadhimi",
+"book": "guarding the heart",
+"q": "Three are protected from Iblis and his soldiers: those who remember Allah, those who cry out of awe of Him, and those who ask for forgiveness before dawn.",
+"ref": "The Prophet (s), Irshad al-Qulub, vol. 1, p. 196",
+"s": [
+{
+"t": "Your heart is like a kingdom",
+"x": "Shaykh Habib al‑Kadhimi says Shaytan is always fighting us for it, back and forth.\n\nOne day he takes it. You ask Allah for forgiveness, and **he is defeated.** Then he comes back.\n\nCan a heart ever be so well guarded that he can't take it?"
+},
+{
+"t": "Yes. Three kinds of people",
+"x": "The Prophet (s) said:\n\n\"Three are **protected from Iblis and his soldiers:** those who remember Allah, those who cry out of awe of Him, and those who ask for forgiveness before dawn.\"\n\nShaytan can still bother them, the Shaykh says. But he can't take over.\n\nWhy these three?",
+"f": "Irshad al-Qulub, vol. 1, p. 196"
+},
+{
+"t": "1. They remember Allah",
+"x": "We sin when we forget Him.\n\nIf you remember Allah, and remember that this act angers Him, would you still go ahead?\n\nWhen the heart remembers, **Shaytan backs away.** When it forgets, he grabs it.\n\nBut the second kind goes deeper than remembering."
+},
+{
+"t": "2. They cry out of awe",
+"x": "This is not crying over a sin. Some people cry bitterly after a sin, he says, then go back to it the next day.\n\nThese tears come from **feeling how great Allah is.** Like the shiver some people get when they see the Ka'ba for the first time.\n\nAnd the third kind? They are awake while the world sleeps."
+},
+{
+"t": "3. They ask before dawn",
+"x": "Billions of people are asleep. A few raise their hands and repeat **\"al‑afw, al‑afw\"** (forgive me), with tears on their cheeks.\n\nThe Shaykh says Allah shows them to His angels with pride.\n\nThe Quran mentions them too: \"those who seek forgiveness before dawn.\"\n\nSo what happens if one of these people slips?",
+"f": "Quran 3:17"
+},
+{
+"t": "Allah guards their heart",
+"x": "They may still have a moment of forgetting, and Shaytan may get in. But the Shaykh says **Allah Himself drives him out,** as if to say: \"This heart is Mine.\"\n\nThat is how you keep Shaytan out. You remember Allah, you stand in awe of Him, and you ask Him to forgive you before dawn.\n\n**Could you start tonight, a few minutes before Fajr?**"
+}
+],
+"src": "Retold in English from a lecture by Shaykh Habib al-Kadhimi, Khayr al-Zad 71.",
+"u": "https://youtu.be/RIWrA_CnWXk",
+"v": 1,
+"img": "l_C-10.jpg"
 }
 ];

@@ -1,6 +1,17 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "C-10",
+"on": "2026-12-28T21:31:42+08:00",
+"t": "How do I keep Shaytan out of my heart?",
+"u": "https://www.instagram.com/p/DhfnZd-IM8i/",
+"go": [
+"Watch the full talk",
+"https://youtu.be/RIWrA_CnWXk"
+],
+"learn": 1
+},
+{
 "id": "SO-13",
 "on": "2026-12-28T18:01:45+08:00",
 "t": "٦ أدوات شيعية تستحق التجربة: مكتبات وأحاديث ودروس وزيارات",
