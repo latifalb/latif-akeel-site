@@ -1,6 +1,23 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "SO-28",
+"on": "2026-12-29T07:54:33+08:00",
+"t": "٣ أفلام شيعية شاهدوها الليلة، كلها مجانية على يوتيوب",
+"u": "https://www.instagram.com/p/Dhguq5YoZlS/",
+"x": [
+"١. النبأ العظيم @al_mayeen\nسيرة أمير المؤمنين (ع) من الكعبة إلى خيبر والغدير. ١٤ دقيقة، بالعربية مع ترجمة إنجليزية",
+"٢. وُلِد في بيت الله @ahmad__seddiq\nقصة ولادة أمير المؤمنين (ع) في جوف الكعبة. ١٨ دقيقة، وله نسخة إنجليزية",
+"٣. سيكلّمك ميت @deenwellco\nوفاة سلمان المحمدي (رض) برواية الأصبغ بن نباتة. ١٢ دقيقة، بالإنجليزية، ويمكن تفعيل الترجمة التلقائية إلى العربية من إعدادات يوتيوب",
+"بأي فيلم ستبدأ؟",
+"—",
+"3 Shia films to watch tonight, all free on YouTube:",
+"01 The Great Tidings @al_mayeen: Imam Ali (as), from the Kaaba to Khaybar and Ghadir. 14 min, Arabic with English subtitles\n02 Born in the House of God @ahmad__seddiq: the birth of Imam Ali (as) inside the Kaaba. 18 min, with a separate English version\n03 A Dead Man Will Speak to You @deenwellco: the death of Salman, from the report of al-Asbagh ibn Nubata. 12 min, in English",
+"Which one are you starting with?"
+],
+"ar": 1
+},
+{
 "id": "NA-08",
 "on": "2026-12-28T23:55:26+08:00",
 "t": "في منتصف الثمانينيات غطّى النظام البعثي البائد مدوّنات الإيوان الذهبي في مرقد الإمام علي (ع) بصفائح صقيلة خالية من أيّ كتابة",
