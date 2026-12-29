@@ -1,6 +1,17 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "ON-01",
+"on": "2026-12-29T15:01:34+08:00",
+"t": "A full day of worship in one app. This is ShiaNūr",
+"u": "https://www.instagram.com/p/DhhfiQaFYov/",
+"x": [
+"What's inside:\n- Today's duas, a'mal and occasions, ready when it's time\n- A tracker for missed prayers and fasts\n- Duas and ziyarat with transliteration and translation\n- Prayer times with adhan, plus guides for wudu, ghusl and Salat al-Layl\n- A Quran reciter that follows along and marks a skipped word in red",
+"Free on iPhone and Android, in 17 languages. @shianurofficial",
+"Which app should we show next?"
+]
+},
+{
 "id": "SO-17",
 "on": "2026-12-29T12:02:22+08:00",
 "t": "Where to buy Shia books, part 2. Eight more shops, many of them from your tags",
