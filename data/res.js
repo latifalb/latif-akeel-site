@@ -163,6 +163,61 @@ const SHOPS = [
 "From the posts",
 [
 {
+"k": "o:BA-05:0",
+"n": "ومضات",
+"d": "خواطر قصيرة في تهذيب النفس والسير إلى الله تعالى",
+"u": "https://alseraj.net/compositions/%D9%83%D8%AA%D8%A7%D8%A8-%D9%88%D9%85%D8%B6%D8%A7%D8%AA/",
+"c": 1,
+"f": "BA-05",
+"g": "Get the book",
+"ar": 1,
+"i": 0
+},
+{
+"k": "o:BA-05:1",
+"n": "الوصايا الأربعون",
+"d": "وصايا عملية في النفس والزواج والصيام والحج والزيارة",
+"u": "https://alseraj.net/compositions/%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D9%88%D8%B5%D8%A7%D9%8A%D8%A7-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D9%88%D9%86/",
+"c": 1,
+"f": "BA-05",
+"g": "Get the book",
+"ar": 1,
+"i": 1
+},
+{
+"k": "o:BA-05:2",
+"n": "أسرار الصلاة",
+"d": "كيف تنتقل الصلاة من حركات معتادة إلى حضور القلب؟",
+"u": "https://alseraj.net/compositions/%D9%83%D8%AA%D8%A7%D8%A8-%D8%A3%D8%B3%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/",
+"c": 1,
+"f": "BA-05",
+"g": "Get the book",
+"ar": 1,
+"i": 2
+},
+{
+"k": "o:BA-05:3",
+"n": "نحو أسرة سعيدة",
+"d": "كيف نبني بيتًا تسكن إليه النفس، في ضوء القرآن والروايات؟",
+"u": "https://alseraj.net/compositions/%D9%83%D8%AA%D8%A7%D8%A8-%D9%86%D8%AD%D9%88-%D8%A3%D8%B3%D8%B1%D8%A9-%D8%B3%D8%B9%D9%8A%D8%AF%D8%A9/",
+"c": 1,
+"f": "BA-05",
+"g": "Get the book",
+"ar": 1,
+"i": 3
+},
+{
+"k": "o:BA-05:4",
+"n": "نحو عشق الحسين (ع)",
+"d": "تهيئة روحية تقرّب القلب من الإمام الحسين (ع)",
+"u": "https://alseraj.net/compositions/%D9%83%D8%AA%D8%A7%D8%A8-%D9%86%D8%AD%D9%88-%D8%B9%D8%B4%D9%82-%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86/",
+"c": 1,
+"f": "BA-05",
+"g": "Get the book",
+"ar": 1,
+"i": 4
+},
+{
 "k": "o:BA-02:0",
 "n": "صلح الإمام الحسن (ع)",
 "d": "قراءة جديدة تبيّن أنّ الصلح كان فتحًا مبينًا لمشروع الإمام علي (ع)",
@@ -171,7 +226,7 @@ const SHOPS = [
 "f": "BA-02",
 "g": "Get the book",
 "ar": 1,
-"i": 0
+"i": 5
 },
 {
 "k": "o:BA-02:1",
@@ -182,7 +237,7 @@ const SHOPS = [
 "f": "BA-02",
 "g": "Get the book",
 "ar": 1,
-"i": 1
+"i": 6
 },
 {
 "k": "o:BA-02:2",
@@ -193,7 +248,7 @@ const SHOPS = [
 "f": "BA-02",
 "g": "Get the book",
 "ar": 1,
-"i": 2
+"i": 7
 },
 {
 "k": "o:BA-02:3",
@@ -204,7 +259,7 @@ const SHOPS = [
 "f": "BA-02",
 "g": "Get the book",
 "ar": 1,
-"i": 3
+"i": 8
 },
 {
 "k": "o:SO-21:0",
@@ -215,7 +270,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Get the book",
-"i": 4
+"i": 9
 },
 {
 "k": "o:SO-21:1",
@@ -226,7 +281,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Get the book",
-"i": 5
+"i": 10
 },
 {
 "k": "o:SO-21:2",
@@ -237,7 +292,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Get the book",
-"i": 6
+"i": 11
 },
 {
 "k": "o:SO-21:3",
@@ -248,7 +303,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Read it free",
-"i": 7
+"i": 12
 },
 {
 "k": "o:SO-21:4",
@@ -259,7 +314,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Read it free",
-"i": 8
+"i": 13
 },
 {
 "k": "o:SO-21:5",
@@ -270,7 +325,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Get the book",
-"i": 9
+"i": 14
 },
 {
 "k": "o:SO-21:6",
@@ -281,7 +336,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Get the book",
-"i": 10
+"i": 15
 },
 {
 "k": "o:B-02:0",
@@ -292,7 +347,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-02",
 "g": "Read it free",
-"i": 11
+"i": 16
 },
 {
 "k": "o:B-02:1",
@@ -303,7 +358,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-02",
 "g": "Read it free",
-"i": 12
+"i": 17
 },
 {
 "k": "o:B-02:2",
@@ -314,7 +369,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-02",
 "g": "Read it free",
-"i": 13
+"i": 18
 },
 {
 "k": "o:BS-SECOND-CHANCE:0",
@@ -324,7 +379,7 @@ const SHOPS = [
 "c": 1,
 "f": "BS-SECOND-CHANCE",
 "g": "Get the book",
-"i": 14
+"i": 19
 },
 {
 "k": "o:B-01:0",
@@ -335,7 +390,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-01",
 "g": "Read it free",
-"i": 15
+"i": 20
 },
 {
 "k": "o:B-01:1",
@@ -346,7 +401,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-01",
 "g": "Read it free",
-"i": 16
+"i": 21
 },
 {
 "k": "o:B-01:2",
@@ -357,7 +412,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-01",
 "g": "Read it free",
-"i": 17
+"i": 22
 },
 {
 "k": "o:SH-01:0",
@@ -367,7 +422,7 @@ const SHOPS = [
 "c": 1,
 "f": "SH-01",
 "g": "Get the book",
-"i": 18
+"i": 23
 }
 ]
 ],

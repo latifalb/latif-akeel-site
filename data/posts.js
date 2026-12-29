@@ -1,6 +1,13 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "BA-05",
+"on": "2026-12-29T18:01:34+08:00",
+"t": "خمسة كتب للشيخ حبيب الكاظمي، كلّها متاحة مجانًا على موقعه الرسمي، شبكة السراج",
+"u": "https://www.instagram.com/p/Dhh0JieofDX/",
+"ar": 1
+},
+{
 "id": "ON-01",
 "on": "2026-12-29T15:01:34+08:00",
 "t": "A full day of worship in one app. This is ShiaNūr",
