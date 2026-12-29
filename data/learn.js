@@ -429,5 +429,48 @@ const LEARN = [
 "u": "https://youtu.be/RIWrA_CnWXk",
 "v": 1,
 "img": "l_C-10.jpg"
+},
+{
+"id": "C-06",
+"on": "2026-12-29",
+"t": "How does an Imam keep us united?",
+"by": "Shaykh Hussein Al Yasin",
+"book": "the Imamah",
+"q": "Allah made obeying us an order for the community, and our Imamah a safety from division.",
+"ref": "Lady Fatima (a), Bihar al-Anwar, vol. 29, p. 223",
+"s": [
+{
+"t": "Lady Fatima (a) told us",
+"x": "After the Prophet (s) passed away, she gave a sermon in his mosque. In it she said:\n\n\"Allah made obeying us an order for the community, and **our Imamah a safety from division.**\"\n\nBut how does following an Imam stop people from splitting apart?",
+"f": "Bihar al-Anwar, vol. 29, p. 223"
+},
+{
+"t": "It starts with what he knows",
+"x": "Shaykh Hussein Al Yasin says one of the most important qualities of the Prophet (s) and the Imams is **their knowledge.**\n\nTo show how deep it goes, he reads one conversation.\n\nAbu Basir went to Imam al-Sadiq (as) and asked him about it. What did the Imam tell him?"
+},
+{
+"t": "\"We have al-Jami'a\"",
+"x": "It is a scroll, 70 cubits long. The Prophet (s) spoke the words and **Imam Ali (as) wrote them down.**\n\nIt has every halal and haram, and everything people need. Even what you owe someone **for a scratch.**\n\nThen the Imam showed him what he meant.",
+"f": "Al-Kafi, vol. 1, p. 239"
+},
+{
+"t": "\"Do you allow me?\"",
+"x": "The Imam asked permission first. Abu Basir said: \"I am yours. Do as you wish.\"\n\nThe Imam pressed him with his hand and said: **\"Even the compensation for this.\"**\n\nThe Shaykh says: look how exact this religion is, and how it protects people's dignity. Even a student's, with his own Imam.\n\nSo was that all the Imam knew?",
+"f": "Al-Kafi, vol. 1, p. 239"
+},
+{
+"t": "There was still more",
+"x": "He told him they also have:\n\n**The knowledge of the prophets** who came before.\n\n**The Mushaf of Fatima (a).** It is not another Quran. The Imam swore that not one letter of the Quran is in it. The Shaykh calls it a book of knowledge.\n\n**The knowledge of what happens,** night and day, until the Day of Judgement.",
+"f": "Al-Kafi, vol. 1, pp. 239-240"
+},
+{
+"t": "So how does he keep us united?",
+"x": "When people disagree, there is **someone who truly knows the answer.**\n\nThat is why, the Shaykh says, the Imams are at the centre and we have to follow them.\n\nAnd that scroll? He says it is with Imam al‑Mahdi (aj) today.\n\n**This is what Lady Fatima (a) stood up for.**"
+}
+],
+"src": "Retold in English from a lecture by Shaykh Hussein Al Yasin, Jalsat Fikriya.",
+"u": "https://youtu.be/AlfWs6TIUJ0",
+"v": 1,
+"img": "l_C-06.jpg"
 }
 ];

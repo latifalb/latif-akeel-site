@@ -1,6 +1,17 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "C-06",
+"on": "2026-12-29T21:31:37+08:00",
+"t": "How does an Imam keep us united?",
+"u": "https://www.instagram.com/p/DhiMMAnIdXf/",
+"go": [
+"Watch the full talk",
+"https://youtu.be/AlfWs6TIUJ0"
+],
+"learn": 1
+},
+{
 "id": "BA-05",
 "on": "2026-12-29T18:01:34+08:00",
 "t": "خمسة كتب للشيخ حبيب الكاظمي، كلّها متاحة مجانًا على موقعه الرسمي، شبكة السراج",
