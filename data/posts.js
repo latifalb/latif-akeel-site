@@ -1,6 +1,17 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "SO-56",
+"on": "2026-12-29T23:21:01+08:00",
+"t": "Tu parles français ? 5 comptes chiites à suivre",
+"u": "https://www.instagram.com/p/DhiYspfIUJd/",
+"x": [
+"1. @publications.chiites : des cours en ligne et un regard chiite sur les sujets du moment\n2. @partisane_des_ahlul_beyt : les mérites des prières et des dhikr, et des présentations de livres avec @albayyinah.fr\n3. @almirath._ : la vie des Imams (as), racontée en vidéos et en carrousels\n4. @institut_iman : des cours d’arabe et de sciences religieuses au Bourget, dès 15 ans\n5. @fadakedition : des livres pour enfants, et 14 numéros de Fadak Mag à lire gratuitement grâce au lien dans leur bio",
+"Enregistre ce post et envoie-le à un ami francophone.",
+"Quel compte faut-il ajouter ? Écris son nom en commentaire."
+]
+},
+{
 "id": "C-06",
 "on": "2026-12-29T21:31:37+08:00",
 "t": "How does an Imam keep us united?",
