@@ -1,5 +1,5 @@
 /* The shelves: Latif's picks, from his posts. Built by build_data.py. */
-const SHEETS = {"covers": {"cols": 8, "rows": 3, "w": 168, "h": 244}, "books": {"cols": 6, "rows": 4, "w": 210, "h": 305}, "pubs": {"cols": 5, "rows": 8, "w": 200, "h": 250}, "pods": {"cols": 6, "rows": 11, "w": 288, "h": 162}, "chan": {"cols": 6, "rows": 3, "w": 288, "h": 162}, "icons": {"cols": 7, "rows": 5, "w": 300, "h": 300, "x": "webp"}, "kids": {"cols": 8, "rows": 3, "w": 200, "h": 250}, "kidtv": {"cols": 6, "rows": 8, "w": 288, "h": 162}};
+const SHEETS = {"covers": {"cols": 8, "rows": 7, "w": 168, "h": 244}, "books": {"cols": 6, "rows": 4, "w": 210, "h": 305}, "pubs": {"cols": 5, "rows": 8, "w": 200, "h": 250}, "pods": {"cols": 6, "rows": 11, "w": 288, "h": 162}, "chan": {"cols": 6, "rows": 3, "w": 288, "h": 162}, "icons": {"cols": 7, "rows": 5, "w": 300, "h": 300, "x": "webp"}, "kids": {"cols": 8, "rows": 3, "w": 200, "h": 250}, "kidtv": {"cols": 6, "rows": 8, "w": 288, "h": 162}};
 const SHOPS = [
 {
 "id": "books",
@@ -16,6 +16,93 @@ const SHOPS = [
 "Where to buy",
 [
 {
+"k": "b:als",
+"n": "Alseerat",
+"p": "USA",
+"d": "Dearborn Heights, Michigan",
+"c": 4,
+"u": "https://www.instagram.com/alseerat.usa/",
+"ig": "alseerat.usa",
+"f": "SO-17",
+"i": 0
+},
+{
+"k": "b:huj",
+"n": "Hujjat Bookshop",
+"p": "UK",
+"d": "London. Ships worldwide",
+"c": 4,
+"u": "https://hujjatbookshop.co.uk",
+"f": "SO-17",
+"i": 4
+},
+{
+"k": "b:gp",
+"n": "GreenPalm",
+"p": "India",
+"d": "Delhi. Delivers across India",
+"c": 4,
+"u": "https://www.instagram.com/greenpalmindia/",
+"ig": "greenpalmindia",
+"f": "SO-17",
+"i": 8
+},
+{
+"k": "b:aus",
+"n": "Shia Books",
+"p": "Australia",
+"d": "Sydney. Ships worldwide",
+"c": 4,
+"u": "https://www.instagram.com/_shiabooks/",
+"ig": "_shiabooks",
+"f": "SO-17",
+"i": 12
+},
+{
+"k": "b:bur",
+"n": "al-Burāq",
+"p": "Online",
+"d": "US-based. Ships worldwide",
+"c": 4,
+"u": "https://www.instagram.com/alburaq.publications/",
+"ig": "alburaq.publications",
+"f": "SO-17",
+"i": 16
+},
+{
+"k": "b:sbc",
+"n": "Sun Behind The Cloud",
+"p": "Tafsir, poetry and kids’ stories",
+"d": "UK. Ships internationally",
+"c": 4,
+"u": "https://www.instagram.com/sunbehindcloud/",
+"ig": "sunbehindcloud",
+"f": "SO-17",
+"i": 20
+},
+{
+"k": "b:sk",
+"n": "Shia Kids",
+"p": "Books and toys for kids",
+"d": "UK. Ships to some countries",
+"c": 4,
+"u": "https://www.instagram.com/shiakidsorg/",
+"ig": "shiakidsorg",
+"f": "SO-17",
+"i": 24
+},
+{
+"k": "b:kisa",
+"n": "Al-kisa Foundation",
+"p": "Print, plus free downloads",
+"d": "US store. Some titles are free as digital copies",
+"c": 4,
+"u": "https://www.instagram.com/alkisafoundation/",
+"ig": "alkisafoundation",
+"f": "SO-17",
+"i": 28
+},
+{
 "k": "b:shelves",
 "n": "Shia Shelves",
 "p": "Australia",
@@ -24,7 +111,7 @@ const SHOPS = [
 "u": "https://shiashelves.com.au",
 "ig": "shiashelves",
 "f": "SO-05",
-"i": 0
+"i": 32
 },
 {
 "k": "b:taha",
@@ -35,7 +122,7 @@ const SHOPS = [
 "u": "https://houseoftaha.com",
 "ig": "houseoftaha",
 "f": "SO-05",
-"i": 4
+"i": 36
 },
 {
 "k": "b:cok",
@@ -46,7 +133,7 @@ const SHOPS = [
 "u": "https://cityofknowledge.ca",
 "ig": "cityofknowledge_",
 "f": "SO-05",
-"i": 8
+"i": 40
 },
 {
 "k": "b:ahlulbayt",
@@ -57,7 +144,7 @@ const SHOPS = [
 "u": "https://ahlulbaytbookstore.com",
 "ig": "ahlulbayt_bookstore",
 "f": "SO-05",
-"i": 12
+"i": 44
 },
 {
 "k": "b:shabab",
@@ -68,7 +155,7 @@ const SHOPS = [
 "u": "https://shababaljanneh.com",
 "ig": "shababaljanneh",
 "f": "SO-05",
-"i": 16
+"i": 48
 }
 ]
 ],

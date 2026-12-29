@@ -1,6 +1,12 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "SO-17",
+"on": "2026-12-29T12:02:22+08:00",
+"t": "Where to buy Shia books, part 2. Eight more shops, many of them from your tags",
+"u": "https://www.instagram.com/p/DhhLBn2jRoC/"
+},
+{
 "id": "SO-28",
 "on": "2026-12-29T07:54:33+08:00",
 "t": "٣ أفلام شيعية شاهدوها الليلة، كلها مجانية على يوتيوب",
