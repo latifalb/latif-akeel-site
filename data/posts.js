@@ -1,6 +1,24 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "C-13",
+"on": "2026-12-30T21:31:39+08:00",
+"t": "Are you the same person at home?",
+"u": "https://www.instagram.com/p/Dhkw_EKIZd1/",
+"x": [
+"Ayatollah Shaykh Muhammad Hadi Al Radi says one of the signs of faith is that a person's outside is like his inside. He explains that \"inside\" here doesn't mean the thoughts in your chest. It means what people don't see: what you do when you get home and you're alone.",
+"If everyone's outside matched their inside, he says, our life would perhaps be different from what it is now.",
+"What is one good thing you could do tonight that nobody will see? Keep the answer to yourself."
+],
+"src": [
+"Source: Ayatollah Shaykh Muhammad Hadi Al Radi, clip by @tabseraa. Retold in English."
+],
+"go": [
+"Watch the clip",
+"https://www.instagram.com/reel/DhfyQDZq_3Z/"
+]
+},
+{
 "id": "BA-06",
 "on": "2026-12-30T18:01:41+08:00",
 "t": "خمسة كتيّبات للسيد محمد باقر السيستاني، قصيرة ومتاحة مجانًا على الإنترنت",
