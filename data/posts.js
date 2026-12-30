@@ -1,6 +1,23 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "W3-C2",
+"on": "2026-12-30T15:01:32+08:00",
+"t": "4 rak'ahs on a Friday of Rajab",
+"u": "https://www.instagram.com/p/DhkEVt8lcb5/",
+"x": [
+"There are only two Fridays of Rajab left: 1 Jan and 8 Jan. Pray it between Dhuhr and Asr, two at a time.",
+"No time for that? Read al-Ikhlas 100 times on the Friday. The least we can do."
+],
+"src": [
+"Sources: Mafatih al-Jinan (acts of Rajab), Iqbal al-A'mal 3:200. Praying two at a time: sistani.org/6343."
+],
+"act": [
+"",
+0
+]
+},
+{
 "id": "SO-56",
 "on": "2026-12-29T23:21:01+08:00",
 "t": "Tu parles français ? 5 comptes chiites à suivre",
