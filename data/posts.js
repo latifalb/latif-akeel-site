@@ -1,6 +1,12 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "BA-09",
+"on": "2026-12-31T06:01:48+08:00",
+"t": "5 books by Dr Mohammad Ali Shomali, all in English",
+"u": "https://www.instagram.com/p/DhlrW1NmZj4/"
+},
+{
 "id": "CA-03",
 "on": "2026-12-31T02:01:37+08:00",
 "t": "لماذا رفض الإمام أن يدعو له؟",
