@@ -1,5 +1,5 @@
 /* The shelves: Latif's picks, from his posts. Built by build_data.py. */
-const SHEETS = {"covers": {"cols": 8, "rows": 7, "w": 168, "h": 244}, "books": {"cols": 6, "rows": 4, "w": 210, "h": 305}, "pubs": {"cols": 5, "rows": 8, "w": 200, "h": 250}, "pods": {"cols": 6, "rows": 11, "w": 288, "h": 162}, "chan": {"cols": 6, "rows": 3, "w": 288, "h": 162}, "icons": {"cols": 7, "rows": 5, "w": 300, "h": 300, "x": "webp"}, "kids": {"cols": 8, "rows": 3, "w": 200, "h": 250}, "kidtv": {"cols": 6, "rows": 8, "w": 288, "h": 162}};
+const SHEETS = {"covers": {"cols": 8, "rows": 7, "w": 168, "h": 244}, "books": {"cols": 6, "rows": 5, "w": 210, "h": 305}, "pubs": {"cols": 5, "rows": 8, "w": 200, "h": 250}, "pods": {"cols": 6, "rows": 11, "w": 288, "h": 162}, "chan": {"cols": 6, "rows": 3, "w": 288, "h": 162}, "icons": {"cols": 7, "rows": 5, "w": 300, "h": 300, "x": "webp"}, "kids": {"cols": 8, "rows": 3, "w": 200, "h": 250}, "kidtv": {"cols": 6, "rows": 8, "w": 288, "h": 162}};
 const SHOPS = [
 {
 "id": "books",
@@ -163,6 +163,61 @@ const SHOPS = [
 "From the posts",
 [
 {
+"k": "o:BA-06:0",
+"n": "تجربتي مع الدين",
+"d": "كيف ينسجم الدين مع ضمير الإنسان؟ من تجربة المؤلف نفسه",
+"u": "https://alfeker.net/b/5106/",
+"c": 1,
+"f": "BA-06",
+"g": "Get the book",
+"ar": 1,
+"i": 0
+},
+{
+"k": "o:BA-06:1",
+"n": "أفي الله شكّ؟",
+"d": "جواب عقلي هادئ على الشكّ في وجود الله تعالى",
+"u": "https://alfeker.net/b/5107/",
+"c": 1,
+"f": "BA-06",
+"g": "Get the book",
+"ar": 1,
+"i": 1
+},
+{
+"k": "o:BA-06:2",
+"n": "تجربتي التربوية في الحياة",
+"d": "كيف يعرف الإنسان نفسه، ويقوّي إرادته، ويحاسبها؟",
+"u": "https://alfeker.net/b/5111/",
+"c": 1,
+"f": "BA-06",
+"g": "Get the book",
+"ar": 1,
+"i": 2
+},
+{
+"k": "o:BA-06:3",
+"n": "تهذيب النفس",
+"d": "كيف يبدأ بناء المجتمع من تهذيب النفس؟",
+"u": "https://alfeker.net/b/5112/",
+"c": 1,
+"f": "BA-06",
+"g": "Get the book",
+"ar": 1,
+"i": 3
+},
+{
+"k": "o:BA-06:4",
+"n": "رسالة المرأة في الحياة",
+"d": "مكانة المرأة ودورها في الأسرة والمجتمع",
+"u": "https://alfeker.net/b/5113/",
+"c": 1,
+"f": "BA-06",
+"g": "Get the book",
+"ar": 1,
+"i": 4
+},
+{
 "k": "o:BA-05:0",
 "n": "ومضات",
 "d": "خواطر قصيرة في تهذيب النفس والسير إلى الله تعالى",
@@ -171,7 +226,7 @@ const SHOPS = [
 "f": "BA-05",
 "g": "Get the book",
 "ar": 1,
-"i": 0
+"i": 5
 },
 {
 "k": "o:BA-05:1",
@@ -182,7 +237,7 @@ const SHOPS = [
 "f": "BA-05",
 "g": "Get the book",
 "ar": 1,
-"i": 1
+"i": 6
 },
 {
 "k": "o:BA-05:2",
@@ -193,7 +248,7 @@ const SHOPS = [
 "f": "BA-05",
 "g": "Get the book",
 "ar": 1,
-"i": 2
+"i": 7
 },
 {
 "k": "o:BA-05:3",
@@ -204,7 +259,7 @@ const SHOPS = [
 "f": "BA-05",
 "g": "Get the book",
 "ar": 1,
-"i": 3
+"i": 8
 },
 {
 "k": "o:BA-05:4",
@@ -215,7 +270,7 @@ const SHOPS = [
 "f": "BA-05",
 "g": "Get the book",
 "ar": 1,
-"i": 4
+"i": 9
 },
 {
 "k": "o:BA-02:0",
@@ -226,7 +281,7 @@ const SHOPS = [
 "f": "BA-02",
 "g": "Get the book",
 "ar": 1,
-"i": 5
+"i": 10
 },
 {
 "k": "o:BA-02:1",
@@ -237,7 +292,7 @@ const SHOPS = [
 "f": "BA-02",
 "g": "Get the book",
 "ar": 1,
-"i": 6
+"i": 11
 },
 {
 "k": "o:BA-02:2",
@@ -248,7 +303,7 @@ const SHOPS = [
 "f": "BA-02",
 "g": "Get the book",
 "ar": 1,
-"i": 7
+"i": 12
 },
 {
 "k": "o:BA-02:3",
@@ -259,7 +314,7 @@ const SHOPS = [
 "f": "BA-02",
 "g": "Get the book",
 "ar": 1,
-"i": 8
+"i": 13
 },
 {
 "k": "o:SO-21:0",
@@ -270,7 +325,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Get the book",
-"i": 9
+"i": 14
 },
 {
 "k": "o:SO-21:1",
@@ -281,7 +336,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Get the book",
-"i": 10
+"i": 15
 },
 {
 "k": "o:SO-21:2",
@@ -292,7 +347,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Get the book",
-"i": 11
+"i": 16
 },
 {
 "k": "o:SO-21:3",
@@ -303,7 +358,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Read it free",
-"i": 12
+"i": 17
 },
 {
 "k": "o:SO-21:4",
@@ -314,7 +369,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Read it free",
-"i": 13
+"i": 18
 },
 {
 "k": "o:SO-21:5",
@@ -325,7 +380,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Get the book",
-"i": 14
+"i": 19
 },
 {
 "k": "o:SO-21:6",
@@ -336,7 +391,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Get the book",
-"i": 15
+"i": 20
 },
 {
 "k": "o:B-02:0",
@@ -347,7 +402,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-02",
 "g": "Read it free",
-"i": 16
+"i": 21
 },
 {
 "k": "o:B-02:1",
@@ -358,7 +413,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-02",
 "g": "Read it free",
-"i": 17
+"i": 22
 },
 {
 "k": "o:B-02:2",
@@ -369,7 +424,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-02",
 "g": "Read it free",
-"i": 18
+"i": 23
 },
 {
 "k": "o:BS-SECOND-CHANCE:0",
@@ -379,7 +434,7 @@ const SHOPS = [
 "c": 1,
 "f": "BS-SECOND-CHANCE",
 "g": "Get the book",
-"i": 19
+"i": 24
 },
 {
 "k": "o:B-01:0",
@@ -390,7 +445,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-01",
 "g": "Read it free",
-"i": 20
+"i": 25
 },
 {
 "k": "o:B-01:1",
@@ -401,7 +456,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-01",
 "g": "Read it free",
-"i": 21
+"i": 26
 },
 {
 "k": "o:B-01:2",
@@ -412,7 +467,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-01",
 "g": "Read it free",
-"i": 22
+"i": 27
 },
 {
 "k": "o:SH-01:0",
@@ -422,7 +477,7 @@ const SHOPS = [
 "c": 1,
 "f": "SH-01",
 "g": "Get the book",
-"i": 23
+"i": 28
 }
 ]
 ],

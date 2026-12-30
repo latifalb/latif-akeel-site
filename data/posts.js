@@ -1,6 +1,13 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "BA-06",
+"on": "2026-12-30T18:01:41+08:00",
+"t": "خمسة كتيّبات للسيد محمد باقر السيستاني، قصيرة ومتاحة مجانًا على الإنترنت",
+"u": "https://www.instagram.com/p/DhkY9PNlR02/",
+"ar": 1
+},
+{
 "id": "W3-C2",
 "on": "2026-12-30T15:01:32+08:00",
 "t": "4 rak'ahs on a Friday of Rajab",
