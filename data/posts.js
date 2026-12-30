@@ -1,6 +1,16 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "SO-57",
+"on": "2026-12-30T22:27:07+08:00",
+"t": "Looking for an Islamic ring? Here are 6 accounts you can buy from",
+"u": "https://www.instagram.com/p/Dhk3T7hIDH6/",
+"x": [
+"1. @luxurious_rings (Perth, Australia): handmade silver and engraved stones, ships worldwide\n2. @the.gem.bazaar (Sydney, Australia): Yemeni aqeeq and turquoise, thegembazaar.shop\n3. @house_of_aqeeq (Australia): Yemeni aqeeq with new stock weekly, delivers worldwide\n4. @hasan_stones (Isa Town, Bahrain): rings and gemstones, shop 490 in the Isa Town market\n5. @islamicring (online): silver rings and custom pieces, delivers internationally\n6. @ridharings (online): free resizing, ships worldwide, ridharings.com",
+"Which ring shop did we miss?"
+]
+},
+{
 "id": "C-13",
 "on": "2026-12-30T21:31:39+08:00",
 "t": "Are you the same person at home?",
