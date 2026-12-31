@@ -1,5 +1,5 @@
 /* The shelves: Latif's picks, from his posts. Built by build_data.py. */
-const SHEETS = {"covers": {"cols": 8, "rows": 7, "w": 168, "h": 244}, "books": {"cols": 6, "rows": 6, "w": 210, "h": 305}, "pubs": {"cols": 5, "rows": 8, "w": 200, "h": 250}, "pods": {"cols": 6, "rows": 11, "w": 288, "h": 162}, "chan": {"cols": 6, "rows": 3, "w": 288, "h": 162}, "icons": {"cols": 7, "rows": 5, "w": 300, "h": 300, "x": "webp"}, "kids": {"cols": 8, "rows": 3, "w": 200, "h": 250}, "kidtv": {"cols": 6, "rows": 8, "w": 288, "h": 162}};
+const SHEETS = {"covers": {"cols": 8, "rows": 7, "w": 168, "h": 244}, "books": {"cols": 6, "rows": 7, "w": 210, "h": 305}, "pubs": {"cols": 5, "rows": 8, "w": 200, "h": 250}, "pods": {"cols": 6, "rows": 11, "w": 288, "h": 162}, "chan": {"cols": 6, "rows": 3, "w": 288, "h": 162}, "icons": {"cols": 7, "rows": 5, "w": 300, "h": 300, "x": "webp"}, "kids": {"cols": 8, "rows": 3, "w": 200, "h": 250}, "kidtv": {"cols": 6, "rows": 8, "w": 288, "h": 162}};
 const SHOPS = [
 {
 "id": "books",
@@ -163,6 +163,42 @@ const SHOPS = [
 "From the posts",
 [
 {
+"k": "o:BA-11:0",
+"n": "أصول تزكية النفس وتوعيتها",
+"p": "السيد محمد باقر السيستاني",
+"d": "الجزء الأول، ٣٤٦ صفحة",
+"u": "https://alfeker.net/b/6223/",
+"c": 1,
+"f": "BA-11",
+"g": "Get the book",
+"ar": 1,
+"i": 0
+},
+{
+"k": "o:BA-11:1",
+"n": "تهذيب النفس ودوره في بناء الفرد والمجتمع",
+"p": "السيد محمد باقر السيستاني",
+"d": "كتيّب من ٤٢ صفحة",
+"u": "https://alfeker.net/b/5112/",
+"c": 1,
+"f": "BA-11",
+"g": "Get the book",
+"ar": 1,
+"i": 1
+},
+{
+"k": "o:BA-11:2",
+"n": "تهذيب النفس، نسخة صوتية",
+"p": "السيد محمد باقر السيستاني",
+"d": "ساعة واحدة، قناة نقرأ الكتب على يوتيوب",
+"u": "https://youtu.be/ZFE4tmaXeP0",
+"c": 1,
+"f": "BA-11",
+"g": "Get the book",
+"ar": 1,
+"i": 2
+},
+{
 "k": "o:BA-09:0",
 "n": "Discovering Shi'i Islam",
 "d": "Where Shi'i Islam comes from, what it teaches and how it is practised.",
@@ -170,7 +206,7 @@ const SHOPS = [
 "c": 1,
 "f": "BA-09",
 "g": "Get the book",
-"i": 0
+"i": 3
 },
 {
 "k": "o:BA-09:1",
@@ -180,7 +216,7 @@ const SHOPS = [
 "c": 1,
 "f": "BA-09",
 "g": "Get the book",
-"i": 1
+"i": 4
 },
 {
 "k": "o:BA-09:2",
@@ -190,7 +226,7 @@ const SHOPS = [
 "c": 1,
 "f": "BA-09",
 "g": "Get the book",
-"i": 2
+"i": 5
 },
 {
 "k": "o:BA-09:3",
@@ -200,7 +236,7 @@ const SHOPS = [
 "c": 1,
 "f": "BA-09",
 "g": "Get the book",
-"i": 3
+"i": 6
 },
 {
 "k": "o:BA-09:4",
@@ -210,7 +246,7 @@ const SHOPS = [
 "c": 1,
 "f": "BA-09",
 "g": "Get the book",
-"i": 4
+"i": 7
 },
 {
 "k": "o:BA-06:0",
@@ -221,7 +257,7 @@ const SHOPS = [
 "f": "BA-06",
 "g": "Get the book",
 "ar": 1,
-"i": 5
+"i": 8
 },
 {
 "k": "o:BA-06:1",
@@ -232,7 +268,7 @@ const SHOPS = [
 "f": "BA-06",
 "g": "Get the book",
 "ar": 1,
-"i": 6
+"i": 9
 },
 {
 "k": "o:BA-06:2",
@@ -243,7 +279,7 @@ const SHOPS = [
 "f": "BA-06",
 "g": "Get the book",
 "ar": 1,
-"i": 7
+"i": 10
 },
 {
 "k": "o:BA-06:3",
@@ -254,7 +290,7 @@ const SHOPS = [
 "f": "BA-06",
 "g": "Get the book",
 "ar": 1,
-"i": 8
+"i": 11
 },
 {
 "k": "o:BA-06:4",
@@ -265,7 +301,7 @@ const SHOPS = [
 "f": "BA-06",
 "g": "Get the book",
 "ar": 1,
-"i": 9
+"i": 12
 },
 {
 "k": "o:BA-05:0",
@@ -276,7 +312,7 @@ const SHOPS = [
 "f": "BA-05",
 "g": "Get the book",
 "ar": 1,
-"i": 10
+"i": 13
 },
 {
 "k": "o:BA-05:1",
@@ -287,7 +323,7 @@ const SHOPS = [
 "f": "BA-05",
 "g": "Get the book",
 "ar": 1,
-"i": 11
+"i": 14
 },
 {
 "k": "o:BA-05:2",
@@ -298,7 +334,7 @@ const SHOPS = [
 "f": "BA-05",
 "g": "Get the book",
 "ar": 1,
-"i": 12
+"i": 15
 },
 {
 "k": "o:BA-05:3",
@@ -309,7 +345,7 @@ const SHOPS = [
 "f": "BA-05",
 "g": "Get the book",
 "ar": 1,
-"i": 13
+"i": 16
 },
 {
 "k": "o:BA-05:4",
@@ -320,7 +356,7 @@ const SHOPS = [
 "f": "BA-05",
 "g": "Get the book",
 "ar": 1,
-"i": 14
+"i": 17
 },
 {
 "k": "o:BA-02:0",
@@ -331,7 +367,7 @@ const SHOPS = [
 "f": "BA-02",
 "g": "Get the book",
 "ar": 1,
-"i": 15
+"i": 18
 },
 {
 "k": "o:BA-02:1",
@@ -342,7 +378,7 @@ const SHOPS = [
 "f": "BA-02",
 "g": "Get the book",
 "ar": 1,
-"i": 16
+"i": 19
 },
 {
 "k": "o:BA-02:2",
@@ -353,7 +389,7 @@ const SHOPS = [
 "f": "BA-02",
 "g": "Get the book",
 "ar": 1,
-"i": 17
+"i": 20
 },
 {
 "k": "o:BA-02:3",
@@ -364,7 +400,7 @@ const SHOPS = [
 "f": "BA-02",
 "g": "Get the book",
 "ar": 1,
-"i": 18
+"i": 21
 },
 {
 "k": "o:SO-21:0",
@@ -375,7 +411,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Get the book",
-"i": 19
+"i": 22
 },
 {
 "k": "o:SO-21:1",
@@ -386,7 +422,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Get the book",
-"i": 20
+"i": 23
 },
 {
 "k": "o:SO-21:2",
@@ -397,7 +433,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Get the book",
-"i": 21
+"i": 24
 },
 {
 "k": "o:SO-21:3",
@@ -408,7 +444,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Read it free",
-"i": 22
+"i": 25
 },
 {
 "k": "o:SO-21:4",
@@ -419,7 +455,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Read it free",
-"i": 23
+"i": 26
 },
 {
 "k": "o:SO-21:5",
@@ -430,7 +466,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Get the book",
-"i": 24
+"i": 27
 },
 {
 "k": "o:SO-21:6",
@@ -441,7 +477,7 @@ const SHOPS = [
 "c": 1,
 "f": "SO-21",
 "g": "Get the book",
-"i": 25
+"i": 28
 },
 {
 "k": "o:B-02:0",
@@ -452,7 +488,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-02",
 "g": "Read it free",
-"i": 26
+"i": 29
 },
 {
 "k": "o:B-02:1",
@@ -463,7 +499,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-02",
 "g": "Read it free",
-"i": 27
+"i": 30
 },
 {
 "k": "o:B-02:2",
@@ -474,7 +510,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-02",
 "g": "Read it free",
-"i": 28
+"i": 31
 },
 {
 "k": "o:BS-SECOND-CHANCE:0",
@@ -484,7 +520,7 @@ const SHOPS = [
 "c": 1,
 "f": "BS-SECOND-CHANCE",
 "g": "Get the book",
-"i": 29
+"i": 32
 },
 {
 "k": "o:B-01:0",
@@ -495,7 +531,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-01",
 "g": "Read it free",
-"i": 30
+"i": 33
 },
 {
 "k": "o:B-01:1",
@@ -506,7 +542,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-01",
 "g": "Read it free",
-"i": 31
+"i": 34
 },
 {
 "k": "o:B-01:2",
@@ -517,7 +553,7 @@ const SHOPS = [
 "c": 1,
 "f": "B-01",
 "g": "Read it free",
-"i": 32
+"i": 35
 },
 {
 "k": "o:SH-01:0",
@@ -527,7 +563,7 @@ const SHOPS = [
 "c": 1,
 "f": "SH-01",
 "g": "Get the book",
-"i": 33
+"i": 36
 }
 ]
 ],

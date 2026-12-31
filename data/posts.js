@@ -1,6 +1,13 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "BA-11",
+"on": "2026-12-31T15:21:58+08:00",
+"t": "«فتزكية النفس وتربيتها هي فرض عين على كل إنسان راشد، إذ لا فلاح من دونها ولا سلامة بغيرها»",
+"u": "https://www.instagram.com/p/DhmreSdFdBt/",
+"ar": 1
+},
+{
 "id": "SR-01",
 "on": "2026-12-31T12:00:36+08:00",
 "t": "Before the golden dome, there was a tree",
