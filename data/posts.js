@@ -1,6 +1,16 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "SO-58",
+"on": "2027-01-01T05:58:38+08:00",
+"t": "Looking for Shia clothing? Here are 8 brands you can follow",
+"u": "https://www.instagram.com/p/DhoPxqznfp5/",
+"x": [
+"1. @onegooddeedco (Perth, Australia): hoodies, tees and jerseys, ships worldwide, onegooddeedco.com.au\n2. @divine14collection (Australia): hoodies, zips and infant sizes, divine14collection.square.site\n3. @allegiance_apparel (Sydney, Australia): hoodies and tees, kids too, ships worldwide, allegiance.store\n4. @seventy2threads: a new brand inspired by the 72 martyrs of Karbala, online store opening soon\n5. @mawla.shop (Dubai, UAE): hoodies, tracksuits and tees, free worldwide shipping, mawla.shop\n6. @40nightsclothing (United States): hoodies, tees and full sets, 40nightsclothing.com\n7. @maani.iq (Iraq): menswear, delivered across Iraq, order by message\n8. @loohof.ir (Iran): hoodies and tees, delivered across Iran, loohof.ir",
+"Which brand did we miss?"
+]
+},
+{
 "id": "BA-11",
 "on": "2026-12-31T15:21:58+08:00",
 "t": "«فتزكية النفس وتربيتها هي فرض عين على كل إنسان راشد، إذ لا فلاح من دونها ولا سلامة بغيرها»",
