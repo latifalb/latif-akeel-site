@@ -1,6 +1,20 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "SR-01",
+"on": "2026-12-31T12:00:36+08:00",
+"t": "Before the golden dome, there was a tree",
+"u": "https://www.instagram.com/p/DhmUbFNISwa/",
+"x": [
+"A lote tree grew beside the grave of Imam Husayn (as). Visitors used it to find him, and sat in its shade. Harun al-Rashid had it cut down and the ground ploughed, so people would lose the place.",
+"They never did. The tree's name is still there today, on the gate called Bab al-Sidra and the street in front of it."
+],
+"src": [
+"imamhussain.org, the official site of the shrine of Imam Husayn (as), which cites al-Amali by Shaykh al-Tusi and other books",
+"Photo: ليث الموسوي, pic.alkafeel.net"
+]
+},
+{
 "id": "BA-09",
 "on": "2026-12-31T06:01:48+08:00",
 "t": "5 books by Dr Mohammad Ali Shomali, all in English",
