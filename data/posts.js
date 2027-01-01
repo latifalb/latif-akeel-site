@@ -1,6 +1,23 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "C-14",
+"on": "2027-01-01T21:31:39+08:00",
+"t": "What dua do you make for your children?",
+"u": "https://www.instagram.com/p/Dhp6lBPoQXJ/",
+"x": [
+"Sayyid Sadeq al-Mrouj says some mothers and fathers have hearts full of love for their children and want to pray for them, but don't know how or what to ask for.",
+"He points them to Dua 25 in al-Sahifa al-Sajjadiyya, Imam al-Sajjad's (as) own dua for his children. It asks for their health, their faith, their character, and for help in raising them. He says it takes maybe three or four minutes."
+],
+"src": [
+"Source: Sayyid Sadeq al-Mrouj, @sadeq.m.j. Dua: al-Sahifa al-Sajjadiyya, no. 25."
+],
+"go": [
+"Open it",
+"https://www.duas.org/sajjadiya/s25.htm"
+]
+},
+{
 "id": "ON-09",
 "on": "2027-01-01T18:01:36+08:00",
 "t": "عندك سؤال في عقيدتك؟ ابدأ بقناة الباحث، مع السيد علي أبو الحسن",
