@@ -1,5 +1,5 @@
 /* The shelves: Latif's picks, from his posts. Built by build_data.py. */
-const SHEETS = {"covers": {"cols": 8, "rows": 7, "w": 168, "h": 244}, "books": {"cols": 6, "rows": 7, "w": 210, "h": 305}, "pubs": {"cols": 5, "rows": 8, "w": 200, "h": 250}, "pods": {"cols": 6, "rows": 11, "w": 288, "h": 162}, "chan": {"cols": 6, "rows": 3, "w": 288, "h": 162}, "icons": {"cols": 7, "rows": 5, "w": 300, "h": 300, "x": "webp"}, "kids": {"cols": 8, "rows": 3, "w": 200, "h": 250}, "kidtv": {"cols": 6, "rows": 8, "w": 288, "h": 162}};
+const SHEETS = {"covers": {"cols": 8, "rows": 7, "w": 168, "h": 244}, "books": {"cols": 6, "rows": 7, "w": 210, "h": 305}, "pubs": {"cols": 5, "rows": 8, "w": 200, "h": 250}, "pods": {"cols": 6, "rows": 11, "w": 288, "h": 162}, "chan": {"cols": 6, "rows": 3, "w": 288, "h": 162}, "icons": {"cols": 7, "rows": 5, "w": 300, "h": 300, "x": "webp"}, "kids": {"cols": 8, "rows": 5, "w": 200, "h": 250}, "kidtv": {"cols": 6, "rows": 8, "w": 288, "h": 162}};
 const SHOPS = [
 {
 "id": "books",
@@ -1674,6 +1674,56 @@ const SHOPS = [
 "Books and toys",
 [
 {
+"k": "k:saabiqoonbooks",
+"n": "Saabiqoon Books",
+"d": "Books that give children divine role models",
+"c": 4,
+"u": "https://www.instagram.com/saabiqoonbooks/",
+"ig": "saabiqoonbooks",
+"f": "SO-15",
+"i": 0
+},
+{
+"k": "k:aqeelahpublishing",
+"n": "Aqeelah Books",
+"d": "Board books on Sayyida Zaynab and Abbas (as)",
+"c": 4,
+"u": "https://www.instagram.com/aqeelahpublishing/",
+"ig": "aqeelahpublishing",
+"f": "SO-15",
+"i": 4
+},
+{
+"k": "k:mecca_llc",
+"n": "Makers Educational Creative Collaborative for Arts",
+"d": "The story of Khaybar, told by a little bird",
+"c": 4,
+"u": "https://www.instagram.com/mecca_llc/",
+"ig": "mecca_llc",
+"f": "SO-15",
+"i": 8
+},
+{
+"k": "k:littlemominspublishing",
+"n": "Little Mo'mins Publishing",
+"d": "Illustrated short stories of the Imams (as)",
+"c": 4,
+"u": "https://www.instagram.com/littlemominspublishing/",
+"ig": "littlemominspublishing",
+"f": "SO-15",
+"i": 12
+},
+{
+"k": "k:lanternkidspublications",
+"n": "Lantern Kids",
+"d": "Comics, picture books and handwriting practice",
+"c": 4,
+"u": "https://www.instagram.com/lanternkidspublications/",
+"ig": "lanternkidspublications",
+"f": "SO-15",
+"i": 16
+},
+{
 "k": "k:umaimenbooks",
 "n": "UmAimen Books Ltd",
 "d": "Stories and toys about the Ahlulbayt (as)",
@@ -1681,7 +1731,7 @@ const SHOPS = [
 "u": "https://www.instagram.com/umaimenbooks/",
 "ig": "umaimenbooks",
 "f": "SO-04",
-"i": 0
+"i": 20
 },
 {
 "k": "k:kisapublications",
@@ -1691,7 +1741,7 @@ const SHOPS = [
 "u": "https://www.instagram.com/kisapublications/",
 "ig": "kisapublications",
 "f": "SO-04",
-"i": 4
+"i": 24
 },
 {
 "k": "k:sanadipublications",
@@ -1701,7 +1751,7 @@ const SHOPS = [
 "u": "https://www.instagram.com/sanadipublications/",
 "ig": "sanadipublications",
 "f": "SO-04",
-"i": 8
+"i": 28
 },
 {
 "k": "k:figsnolive",
@@ -1711,7 +1761,7 @@ const SHOPS = [
 "u": "https://www.instagram.com/figsnolive/",
 "ig": "figsnolive",
 "f": "SO-04",
-"i": 12
+"i": 32
 },
 {
 "k": "k:uswah_books",
@@ -1721,7 +1771,7 @@ const SHOPS = [
 "u": "https://www.instagram.com/uswah_books/",
 "ig": "uswah_books",
 "f": "SO-04",
-"i": 16
+"i": 36
 }
 ]
 ],
