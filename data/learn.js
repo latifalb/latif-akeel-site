@@ -472,5 +472,22 @@ const LEARN = [
 "u": "https://youtu.be/AlfWs6TIUJ0",
 "v": 1,
 "img": "l_C-06.jpg"
+},
+{
+"id": "S-01",
+"on": "2027-01-01",
+"t": "Can I trust a 'halal' sign?",
+"by": "Sayyid al-Sistani",
+"book": "Everyday rulings",
+"s": [
+{
+"t": "Can I trust a 'halal' sign?",
+"x": "**A 'halal' label or sign alone counts for nothing.**\n\nEat the meat only if you're **confident** it was slaughtered properly, or a **Muslim** slaughtered or sells it.",
+"f": "sistani.org/21988 · 22205"
+}
+],
+"src": "From sistani.org, for followers of Sayyid al-Sistani. Our own translation from the Arabic.",
+"u": "https://www.sistani.org/english/qa/15045/",
+"r": 1
 }
 ];

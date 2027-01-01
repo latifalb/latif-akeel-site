@@ -1,6 +1,17 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "S-01",
+"on": "2027-01-01T15:00:34+08:00",
+"t": "Is a 'Halal' label on the packet enough?",
+"u": "https://www.instagram.com/p/DhpNz7RjUXx/",
+"go": [
+"Read it on sistani.org",
+"https://www.sistani.org/english/qa/15045/"
+],
+"learn": 1
+},
+{
 "id": "SO-58",
 "on": "2027-01-01T05:58:38+08:00",
 "t": "Looking for Shia clothing? Here are 8 brands you can follow",
