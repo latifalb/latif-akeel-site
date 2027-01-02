@@ -1,6 +1,15 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "en",
+"on": "2027-01-02T20:47:14+08:00",
+"t": "Statement from the office of Sayyid al-Sistani in Najaf on the military aggression against Iraq and Iran, 2 January 2027",
+"u": "https://www.instagram.com/p/DhsaSqGIHk5/",
+"src": [
+"Source: the official website of his office, sistani.org/26974"
+]
+},
+{
 "id": "ar",
 "on": "2027-01-02T20:46:39+08:00",
 "t": "بيان مكتب السيد السيستاني (دام ظلّه) في النجف الأشرف بشأن العدوان العسكري على العراق وإيران، ٢٣ رجب ١٤٤٨ هـ",
