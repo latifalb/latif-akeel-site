@@ -2,15 +2,15 @@
 const POSTS = [
 {
 "id": "post",
-"on": "2027-01-02T11:27:15+08:00",
-"t": "تعطيل دروس سماحة الشيخ باقر الإيرواني في الحوزة، مع تجدُّد العدوان على إيران والعراق",
-"u": "https://www.instagram.com/p/DhraNV9odGr/",
+"on": "2027-01-02T11:59:29+08:00",
+"t": "تعطيل دروس سماحة السيد محمد رضا السيستاني في الحوزة، مع تجدد العدوان على إيران والعراق",
+"u": "https://www.instagram.com/p/Dhrd5Z1jd6-/",
 "x": [
-"The hawza lessons of Shaykh Baqir al-Irawani are suspended due to the renewed aggression against Iran and Iraq."
+"The hawza lessons of Sayyid Muhammad Rida al-Sistani are suspended due to the renewed aggression against Iran and Iraq."
 ],
 "src": [
-"Source: the Shaykh's official Telegram channel, 2 January 2027.",
-"المصدر: القناة الرسمية لسماحة الشيخ على تليغرام."
+"Source: Kashkul al-Sistani Telegram channel, 2 January 2027.",
+"المصدر: قناة كشكول السيستاني على تليغرام."
 ],
 "ar": 1
 },
