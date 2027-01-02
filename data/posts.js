@@ -1,6 +1,20 @@
 /* Every post, newest first. Built by build_data.py. */
 const POSTS = [
 {
+"id": "post",
+"on": "2027-01-02T11:27:15+08:00",
+"t": "تعطيل دروس سماحة الشيخ باقر الإيرواني في الحوزة، مع تجدُّد العدوان على إيران والعراق",
+"u": "https://www.instagram.com/p/DhraNV9odGr/",
+"x": [
+"The hawza lessons of Shaykh Baqir al-Irawani are suspended due to the renewed aggression against Iran and Iraq."
+],
+"src": [
+"Source: the Shaykh's official Telegram channel, 2 January 2027.",
+"المصدر: القناة الرسمية لسماحة الشيخ على تليغرام."
+],
+"ar": 1
+},
+{
 "id": "SO-15",
 "on": "2027-01-02T06:01:45+08:00",
 "t": "5 more Shia kids' publishers worth a follow. Part 2, because you kept tagging them",
